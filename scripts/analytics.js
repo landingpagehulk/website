@@ -149,7 +149,6 @@ function chooseConsent(consent) {
   currentConsent = consent;
   consentError.hidden = true;
   consentBanner.hidden = true;
-  settingsButton.focus();
   updateClarityConsent(consent);
   updateGoogleConsent(consent);
 }

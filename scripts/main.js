@@ -1,3 +1,16 @@
+const navigationEntry = performance.getEntriesByType("navigation")[0];
+
+if (navigationEntry?.type !== "back_forward" && !window.location.hash && "scrollRestoration" in history) {
+  history.scrollRestoration = "manual";
+  window.addEventListener("pageshow", () => {
+    const root = document.documentElement;
+    const previousScrollBehavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(0, 0);
+    root.style.scrollBehavior = previousScrollBehavior;
+  }, { once: true });
+}
+
 const previewDialog = document.querySelector(".preview-dialog");
 const openPreviewButton = document.querySelector("[data-open-preview]");
 const closePreviewButton = document.querySelector("[data-close-preview]");
@@ -615,12 +628,8 @@ if (mobileFirstShot && "IntersectionObserver" in window) {
   const mobileFirstObserver = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       mobileFirstShot.classList.toggle("is-visible", entry.isIntersecting);
-      if (!entry.isIntersecting) {
-        const shotImage = mobileFirstShot.querySelector("img");
-        shotImage?.getAnimations().forEach((animation) => animation.cancel());
-      }
     });
-  }, { threshold: 0.35 });
+  }, { threshold: 0.15 });
 
   mobileFirstObserver.observe(mobileFirstShot);
 } else if (mobileFirstShot) {
@@ -677,8 +686,18 @@ if (processList) {
 renderCaseSlide({ eager: true });
 window.setTimeout(() => idle(preloadAdjacentCaseSlides), 1800);
 
-document.querySelectorAll(".faq-list details").forEach((item) => {
+const faqItems = [...document.querySelectorAll(".faq-list details")];
+
+faqItems.forEach((item) => {
   item.addEventListener("toggle", () => {
+    if (item.open) {
+      faqItems.forEach((otherItem) => {
+        if (otherItem !== item && otherItem.open) {
+          otherItem.open = false;
+        }
+      });
+    }
+
     const summary = item.querySelector("summary");
     if (summary) {
       summary.setAttribute("aria-expanded", String(item.open));
