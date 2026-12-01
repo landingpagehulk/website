@@ -25,6 +25,26 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-color: var(--brown) var(--paper);
+  scrollbar-width: auto;
+}
+
+html::-webkit-scrollbar {
+  width: 14px;
+}
+
+html::-webkit-scrollbar-track {
+  background: var(--paper);
+}
+
+html::-webkit-scrollbar-thumb {
+  border: 3px solid var(--paper);
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--lime), var(--brown) 42%);
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: var(--brown);
 }
 
 body {
@@ -1977,7 +1997,7 @@ a {
   display: grid;
   grid-template-columns: 1fr;
   width: min(100% - 48px, 1240px);
-  padding: 64px 24px 20px;
+  padding: 64px 24px 92px;
 }
 
 .footer__brand {
@@ -2077,35 +2097,93 @@ a {
   font-size: 11px;
 }
 
-.whatsapp-chat {
+.bottom-nav {
   position: fixed;
-  right: max(20px, env(safe-area-inset-right));
+  z-index: 30;
   bottom: max(20px, env(safe-area-inset-bottom));
-  z-index: 20;
+  left: 50%;
   display: grid;
-  width: 60px;
-  aspect-ratio: 1;
-  place-items: center;
-  background: #fff;
-  border-radius: 50%;
+  width: min(684px, calc(100% - 40px));
+  min-height: 70px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  padding: 8px;
+  border: 2px solid #fff;
+  border-radius: 18px;
+  background: #0f3323;
+  box-shadow: 0 12px 32px rgba(4, 29, 18, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transform: translateX(-50%);
+}
+
+.bottom-nav__link {
+  display: grid;
+  min-height: 48px;
+  align-items: center;
+  justify-items: center;
+  border-radius: 12px;
   color: #fff;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.bottom-nav__link:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.bottom-nav__link[href="#resources"] {
+  padding-left: 40px;
+}
+
+.bottom-nav__link[href="#pricing"] {
+  padding-right: 16px;
+}
+
+.bottom-nav__contact {
+  display: flex;
+  width: max-content;
+  min-height: 54px;
+  justify-self: center;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-inline: 20px;
+  border: 2px solid transparent;
+  border-radius: 13px;
+  background:
+    linear-gradient(#38c83c, #38c83c) padding-box,
+    conic-gradient(
+      from var(--bottom-nav-border-angle),
+      #7d40ff 0deg,
+      #fbfaf6 8deg,
+      #fbfaf6 14deg,
+      #7d40ff 22deg,
+      #7d40ff 360deg
+    ) border-box;
+  box-shadow: 0 5px 12px rgba(4, 29, 18, 0.2);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  animation: bottom-nav-border-spin 3s linear infinite;
   transition: transform 160ms ease, box-shadow 160ms ease;
 }
 
-.whatsapp-chat:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.32);
+.bottom-nav__contact:hover {
+  box-shadow: 0 8px 16px rgba(4, 29, 18, 0.26);
+  transform: translateY(-2px);
 }
 
-.whatsapp-chat:focus-visible {
-  outline: 3px solid #fff;
+.bottom-nav__contact:focus-visible,
+.bottom-nav__link:focus-visible {
+  outline: 3px solid var(--forest);
   outline-offset: 3px;
 }
 
-.whatsapp-chat svg {
-  width: 50px;
-  height: 50px;
+.bottom-nav__contact svg {
+  width: 34px;
+  height: 34px;
 }
 
 .footer__legal {
@@ -2153,7 +2231,7 @@ a {
 .analytics-consent {
   position: fixed;
   z-index: 40;
-  bottom: max(20px, env(safe-area-inset-bottom));
+  bottom: calc(92px + env(safe-area-inset-bottom));
   left: 50%;
   display: flex;
   width: min(820px, calc(100% - 120px));
@@ -2288,9 +2366,21 @@ a {
   inherits: false;
 }
 
+@property --bottom-nav-border-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
 @keyframes preview-border-spin {
   to {
     --preview-border-angle: 360deg;
+  }
+}
+
+@keyframes bottom-nav-border-spin {
+  to {
+    --bottom-nav-border-angle: 360deg;
   }
 }
 
@@ -2424,6 +2514,66 @@ a {
 @media (max-width: 767px) {
   .section-shell {
     width: calc(100% - 40px);
+  }
+
+  .bottom-nav {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: calc(62px + env(safe-area-inset-bottom));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 0 6px calc(10px + env(safe-area-inset-bottom));
+    border: 2px solid #fff;
+    border-radius: 15px 15px 0 0;
+    background: #0f3323;
+    transform: none;
+  }
+
+  .bottom-nav__link {
+    min-height: 48px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+  }
+
+  .bottom-nav__link[href="#resources"] {
+    padding-left: 0;
+  }
+
+  .bottom-nav__link[href="#pricing"] {
+    padding-right: 0;
+  }
+
+  .bottom-nav__contact {
+    position: relative;
+    top: -29px;
+    width: 62px;
+    min-height: 62px;
+    justify-self: center;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 16px;
+    box-shadow: 0 6px 12px rgba(4, 29, 18, 0.28);
+  }
+
+  .bottom-nav__contact:hover {
+    transform: translateY(-2px);
+  }
+
+  .bottom-nav__contact-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+  }
+
+  .bottom-nav__contact svg {
+    width: 48px;
+    height: 48px;
   }
 
   .announcement {
@@ -3358,7 +3508,7 @@ a {
 
   .footer__inner {
     width: 100%;
-    padding: 30px 24px 24px;
+    padding: 30px 24px 92px;
   }
 
   .footer__brand {
@@ -3466,6 +3616,10 @@ a {
 }
 
 @media (max-width: 380px) {
+  body {
+    min-width: 0;
+  }
+
   .hero__title {
     font-size: 60px;
   }
