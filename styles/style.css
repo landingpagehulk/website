@@ -570,6 +570,10 @@ a {
   .case-filter {
     font-size: 24px;
   }
+
+  .case-filters {
+    margin-bottom: 45px;
+  }
 }
 
 .case-layout {
@@ -721,7 +725,7 @@ a {
 
 .achievement-card__list li {
   position: relative;
-  padding-left: 22px;
+  padding-left: 26px;
   color: #3e3e3e;
   font-size: 13px;
   line-height: 1.35;
@@ -733,13 +737,15 @@ a {
   top: 0.1em;
   left: 0;
   display: grid;
-  width: 14px;
-  height: 14px;
+  box-sizing: border-box;
+  width: 18px;
+  height: 18px;
+  padding: 2px;
   border-radius: 50%;
   background: var(--lime);
-  color: var(--brown);
+  color: #1c1c1c;
   content: "✓";
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 800;
   place-items: center;
 }
@@ -3207,13 +3213,13 @@ a {
   }
 
   .achievement-card__list li {
-    padding-left: 20px;
+    padding-left: 24px;
     font-size: 12px;
   }
 
   .achievement-card__list li::before {
-    width: 14px;
-    height: 14px;
+    width: 18px;
+    height: 18px;
   }
 
   .audit-button--small {
