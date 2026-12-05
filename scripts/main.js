@@ -264,11 +264,18 @@ function updateCaseFilterButtons() {
 
   if (window.matchMedia("(max-width: 767px)").matches) {
     const activeButton = caseFilters?.querySelector(".case-filter.is-active");
-    activeButton?.scrollIntoView({
-      behavior: reducedMotion.matches ? "auto" : "smooth",
-      block: "nearest",
-      inline: "center",
-    });
+    if (activeButton && caseFilters) {
+      const filterRect = caseFilters.getBoundingClientRect();
+      const buttonRect = activeButton.getBoundingClientRect();
+      const left = caseFilters.scrollLeft
+        + buttonRect.left
+        - filterRect.left
+        - (caseFilters.clientWidth - buttonRect.width) / 2;
+      caseFilters.scrollTo({
+        left: Math.max(0, left),
+        behavior: reducedMotion.matches ? "auto" : "smooth",
+      });
+    }
   }
 }
 

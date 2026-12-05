@@ -1,5 +1,5 @@
 const measurementId = "G-1BMP36XB5N";
-const clarityProjectId = "zq4snog85f";
+const clarityProjectId = "zg4snog85f";
 const consentStorageKey = "landingpagehulk.analytics-consent";
 const deniedConsent = {
   analytics_storage: "denied",
