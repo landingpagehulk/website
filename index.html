@@ -107,47 +107,36 @@
           </div>
           <p class="visually-hidden" data-filter-status aria-live="polite">Showing all case studies. HEAT HOODY.</p>
           <div class="case-layout" data-case-carousel>
-            <div class="case-visuals" data-case-visuals>
-              <figure class="case-page case-page--before">
-                <figcaption>BEFORE</figcaption>
-                <div class="case-page__image" data-case-image-slot="before" tabindex="0" aria-label="Before storefront screenshot, scroll to inspect">
-                  <picture>
-                    <source type="image/webp" sizes="(max-width: 767px) 42vw, 22vw">
-                    <img width="300" height="3077" alt="" data-case-image="before" fetchpriority="high" loading="eager" decoding="async">
-                  </picture>
-                  <span class="case-image-fallback" hidden>Case study screenshot unavailable.</span>
-                </div>
-              </figure>
-              <figure class="case-page case-page--after">
-                <figcaption>AFTER</figcaption>
-                <div class="case-page__image" data-case-image-slot="after" tabindex="0" aria-label="After storefront screenshot, scroll to inspect">
-                  <picture>
-                    <source type="image/webp" sizes="(max-width: 767px) 50vw, 22vw">
-                    <img width="300" height="3077" alt="" data-case-image="after" fetchpriority="high" loading="eager" decoding="async">
-                  </picture>
-                  <span class="case-image-fallback" hidden>Case study screenshot unavailable.</span>
-                </div>
-              </figure>
-              <p class="case-scroll-hint">HOVER TO SCROLL</p>
-            </div>
             <article class="achievement-card" aria-labelledby="case-card-title">
               <div class="achievement-card__heading">
-                <p>ACHIEVEMENTS</p>
                 <h3 id="case-card-title"></h3>
               </div>
+              <div class="achievement-card__challenge">
+                <h4>The Challenge</h4>
+                <p data-case-challenge></p>
+              </div>
+              <h4 class="achievement-card__solutions-title">My CRO Solutions</h4>
+              <ul class="achievement-card__list" data-case-bullets></ul>
+              <h4 class="achievement-card__results-title">The Results</h4>
               <div class="achievement-card__stats" aria-label="Case study results">
                 <div><img src="images/sales.svg" width="40" height="40" alt=""><strong data-case-stat="sales"></strong></div>
                 <div><img src="images/cvr.svg" width="40" height="40" alt=""><strong data-case-stat="cvr"></strong></div>
                 <div><img src="images/aov.svg" width="40" height="40" alt=""><strong data-case-stat="aov"></strong></div>
               </div>
-              <h4>WHAT WE DID:</h4>
-              <ul class="achievement-card__list" data-case-bullets></ul>
               <a class="audit-button audit-button--small" href="https://calendly.com/shishir-helps/15min" target="_blank" rel="noopener noreferrer">
-                GET YOUR FREE STORE AUDIT <img src="images/arrow.svg" width="34" height="24" alt="">
+                GET YOUR CRO DESIGN <img src="images/arrow.svg" width="34" height="24" alt="">
               </a>
             </article>
-            <button class="carousel-arrow carousel-arrow--left" type="button" aria-label="Previous case study" data-case-step="-1">←</button>
-            <button class="carousel-arrow carousel-arrow--right" type="button" aria-label="Next case study" data-case-step="1">→</button>
+            <figure class="case-comparison" data-case-comparison>
+              <img data-case-comparison-image width="589" height="755" alt="" loading="eager" decoding="async">
+              <span class="case-comparison__fallback" hidden>Case study screenshot unavailable.</span>
+            </figure>
+            <button class="carousel-arrow carousel-arrow--left" type="button" aria-label="Previous case study" data-case-step="-1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="carousel-arrow carousel-arrow--right" type="button" aria-label="Next case study" data-case-step="1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
           </div>
           <div class="case-dots" role="group" aria-label="Case study slides"></div>
         </div>
@@ -336,19 +325,19 @@
           <ol class="process-list">
             <li>
               <span class="process-list__number">01</span>
-              <div><h3 class="display"> ANALYSIS</h3><p><strong>Traffic Analysis:</strong> Analyze customer journey, visitors persona, and traffic quality<br><strong>Page Analysis:</strong> Identify underperforming pages and what need to improve<br><strong>Funnel Analysis:</strong> Identify where users are dropping off or failing to complete purchases.<br><strong>User Behavior Analysis:</strong> Understand customer journeys, identifying where users are getting confused to purchase and find UX friction.<br><br><strong>Tools:</strong> <em>GA4, Microsoft Clarity, Hotjar and Lucky Orange</em></p></div>
+              <div><h3 class="display">🧠 CRO Strategy</h3><p><strong>Traffic Analysis:</strong> Analyze customer journey, visitors persona, and traffic quality<br><strong>Page Analysis:</strong> Identify underperforming pages and what need to improve<br><strong>Funnel Analysis:</strong> Identify where users are dropping off or failing to complete purchases.<br><strong>User Behavior Analysis:</strong> Understand customer journeys, identifying where users are getting confused to purchase and find UX friction.<br><br><strong>Tools:</strong> <em>GA4, Microsoft Clarity, Hotjar and Lucky Orange</em></p></div>
             </li>
             <li>
               <span class="process-list__number">02</span>
-              <div><h3 class="display">DESIGN IN FIGMA</h3><p>I design the full site in <strong>Figma</strong> based on my data analysis and CRO insights. Every design decision is <strong>data-driven</strong>, from hero section structure and PDP layout to collection pages and cart flow.<br><br>I also research and benchmark the top 5 competitors in the industry to identify more opportunities.</p></div>
+              <div><h3 class="display">🎨 DESIGN IN FIGMA</h3><p>I design the full site in <strong>Figma</strong> based on my data analysis and CRO insights. Every design decision is <strong>data-driven</strong>, from hero section structure and PDP layout to collection pages and cart flow.<br><br>I also research and benchmark the top 5 competitors in the industry to identify more opportunities.</p></div>
             </li>
             <li>
               <span class="process-list__number">03</span>
-              <div><h3 class="display">BUILD</h3><p>I take a flexible approach to Shopify development. Rather than following a fixed development method.<br><br>- <strong>Custom Development:</strong> I use custom development for building complex functionalities and advanced features using Liquid<br>- <strong>Page Builders:</strong> Replo, PageFly, and GemPages for faster implementation and easy content management.<br><br>My goal is to build a solution that fits the client's budget and meets their requirements.</p></div>
+              <div><h3 class="display">🛠️ BUILD</h3><p>I take a flexible approach to Shopify development. Rather than following a fixed development method.<br><br>- <strong>Custom Development:</strong> I use custom development for building complex functionalities and advanced features using Liquid<br>- <strong>Page Builders:</strong> Replo, PageFly, and GemPages for faster implementation and easy content management.<br><br>My goal is to build a solution that fits the client's budget and meets their requirements.</p></div>
             </li>
             <li>
               <span class="process-list__number">04</span>
-              <div><h3 class="display">START A/B TESTING</h3><p>We launch the new experience and run A/B tests against the current version. Go live. Full walkthrough. Everything documented.</p></div>
+              <div><h3 class="display">🔍 START A/B TESTING</h3><p>We launch the new experience and run A/B tests against the current version. Go live. Full walkthrough. Everything documented.</p></div>
             </li>
           </ol>
         </div>

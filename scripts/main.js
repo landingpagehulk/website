@@ -45,8 +45,9 @@ if (previewDialog instanceof HTMLDialogElement) {
 const caseSlides = [
   {
     id: "heatable-hoodie",
-    category: "beauty",
+    category: "supplements",
     title: "HEAT HOODY",
+    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
     stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
     bullets: [
       "Data-Driven Iteration After Launch",
@@ -68,110 +69,69 @@ const caseSlides = [
       height: 3077,
       alt: "HEAT HOODY storefront after redesign",
     },
-  },
-  {
-    id: "herbies-oregano",
-    category: "supplements",
-    title: "HERBIES OREGANO+",
-    stats: null,
-    bullets: ["Additional case-study results are not included in the supplied Figma frame."],
-    before: {
-      webp: "images/case-studies/herbies-oregano-before.webp",
-      fallback: "images/case-studies/herbies-oregano-before.png",
-      width: 300,
-      height: 3529,
-      alt: "Herbies Oregano+ storefront before redesign",
-    },
-    after: {
-      webp: "images/case-studies/herbies-oregano-after.webp",
-      fallback: "images/case-studies/herbies-oregano-after.png",
-      width: 300,
-      height: 1590,
-      alt: "Herbies Oregano+ storefront after redesign",
+    comparison: {
+      webp: "images/case-heathoody-comparison.jpg",
+      fallback: "images/case-heathoody-comparison.jpg",
+      width: 589,
+      height: 755,
+      alt: "HEAT HOODY before and after storefront comparison",
     },
   },
   {
-    id: "zimms-olive-oil",
+    id: "alcami-shilajit",
     category: "food",
-    title: "ZIMMS ORGANICS",
-    stats: null,
-    bullets: ["Additional case-study results are not included in the supplied Figma frame."],
-    before: {
-      webp: "images/case-studies/zimms-olive-oil-before.webp",
-      fallback: "images/case-studies/zimms-olive-oil-before.png",
-      width: 300,
-      height: 3750,
-      alt: "Zimms Organics olive oil storefront before redesign",
-    },
-    after: {
-      webp: "images/case-studies/zimms-olive-oil-after.webp",
-      fallback: "images/case-studies/zimms-olive-oil-after.png",
-      width: 300,
-      height: 3069,
-      alt: "Zimms Organics olive oil storefront after redesign",
+    title: "ALCAMI",
+    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
+    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
+    bullets: [
+      "Data-Driven Iteration After Launch",
+      "Buy Box And Offer Structure To Reduce Friction",
+      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
+      "Product Storytelling Communication",
+    ],
+    comparison: {
+      fallback: "images/case-alcami-comparison.jpg",
+      width: 1854,
+      height: 2377,
+      alt: "Alcami Himalayan Shilajit before and after storefront comparison",
     },
   },
   {
-    id: "healthy-dog-club",
-    category: "pets",
-    title: "HEALTHY DOG CLUB",
-    stats: null,
-    bullets: ["Additional case-study results are not included in the supplied Figma frame."],
-    before: {
-      webp: "images/case-studies/healthy-dog-club-before.webp",
-      fallback: "images/case-studies/healthy-dog-club-before.png",
-      width: 300,
-      height: 2920,
-      alt: "Healthy Dog Club storefront before redesign",
-    },
-    after: {
-      webp: "images/case-studies/healthy-dog-club-after.webp",
-      fallback: "images/case-studies/healthy-dog-club-after.png",
-      width: 300,
-      height: 3069,
-      alt: "Healthy Dog Club storefront after redesign",
-    },
-  },
-  {
-    id: "maju-black-seed-oil",
-    category: "supplements",
-    title: "MAJU BLACK SEED OIL",
-    stats: null,
-    bullets: ["Additional case-study results are not included in the supplied Figma frame."],
-    before: {
-      webp: "images/case-studies/maju-black-seed-oil-before.webp",
-      fallback: "images/case-studies/maju-black-seed-oil-before.png",
-      width: 300,
-      height: 3069,
-      alt: "Maju Black Seed Oil storefront before redesign",
-    },
-    after: {
-      webp: "images/case-studies/maju-black-seed-oil-after.webp",
-      fallback: "images/case-studies/maju-black-seed-oil-after.png",
-      width: 300,
-      height: 2765,
-      alt: "Maju Black Seed Oil storefront after redesign",
-    },
-  },
-  {
-    id: "cyperglow",
+    id: "solarid",
     category: "beauty",
-    title: "CYPERGLOW",
-    stats: null,
-    bullets: ["Additional case-study results are not included in the supplied Figma frame."],
-    before: {
-      webp: "images/case-studies/cyperglow-before.webp",
-      fallback: "images/case-studies/cyperglow-before.png",
-      width: 300,
-      height: 3077,
-      alt: "CyperGlow storefront before redesign",
+    title: "SOLARID",
+    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
+    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
+    bullets: [
+      "Data-Driven Iteration After Launch",
+      "Buy Box And Offer Structure To Reduce Friction",
+      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
+      "Product Storytelling Communication",
+    ],
+    comparison: {
+      fallback: "images/case-solarid-comparison.jpg",
+      width: 2304,
+      height: 2954,
+      alt: "SOLARID before and after storefront comparison",
     },
-    after: {
-      webp: "images/case-studies/cyperglow-after.webp",
-      fallback: "images/case-studies/cyperglow-after.png",
-      width: 300,
-      height: 2847,
-      alt: "CyperGlow storefront after redesign",
+  },
+  {
+    id: "murgil",
+    category: "pets",
+    title: "MURGIL",
+    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
+    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
+    bullets: [
+      "Data-Driven Iteration After Launch",
+      "Buy Box And Offer Structure To Reduce Friction",
+      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
+      "Product Storytelling Communication",
+    ],
+    comparison: {
+      fallback: "images/case-murgil-comparison.jpg",
+      width: 2304,
+      height: 2954,
+      alt: "Murgil before and after storefront comparison",
     },
   },
 ];
@@ -192,6 +152,9 @@ const caseState = { category: "all", slideId: "heatable-hoodie" };
 const preloadedCaseImages = new Set();
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const idle = window.requestIdleCallback?.bind(window) ?? ((callback) => window.setTimeout(callback, 150));
+let caseSlideAnimationTimer;
+let caseSlideAnimationToken = 0;
+let caseSlideAnimating = false;
 
 function filteredCaseSlides() {
   return caseState.category === "all"
@@ -201,6 +164,16 @@ function filteredCaseSlides() {
 
 function currentCaseSlide() {
   return caseSlides.find((slide) => slide.id === caseState.slideId) ?? caseSlides[0];
+}
+
+function cancelCaseSlideAnimation() {
+  if (!caseSlideAnimating) {
+    return;
+  }
+  caseSlideAnimationToken += 1;
+  window.clearTimeout(caseSlideAnimationTimer);
+  caseLayout?.classList.remove("is-sliding-out", "is-sliding-in");
+  caseSlideAnimating = false;
 }
 
 function renderCaseImage(side, imageData, eager = false) {
@@ -235,8 +208,12 @@ function renderCaseImage(side, imageData, eager = false) {
 function updateCaseCard(slide) {
   const title = document.querySelector("#case-card-title");
   const bullets = document.querySelector("[data-case-bullets]");
+  const challenge = document.querySelector("[data-case-challenge]");
   if (title) {
     title.textContent = slide.title;
+  }
+  if (challenge) {
+    challenge.textContent = slide.challenge ?? "";
   }
 
   for (const [key, value] of Object.entries(slide.stats ?? {})) {
@@ -297,8 +274,21 @@ function updateCaseFilterButtons() {
 
 function renderCaseSlide({ eager = false } = {}) {
   const slide = currentCaseSlide();
-  renderCaseImage("before", slide.before, eager);
-  renderCaseImage("after", slide.after, eager);
+  const comparison = document.querySelector("[data-case-comparison]");
+  const image = document.querySelector("[data-case-comparison-image]");
+  const fallback = comparison?.querySelector(".case-comparison__fallback");
+  if (image instanceof HTMLImageElement && slide.comparison) {
+    image.hidden = false;
+    image.width = slide.comparison.width;
+    image.height = slide.comparison.height;
+    image.alt = slide.comparison.alt;
+    image.loading = eager ? "eager" : "lazy";
+    image.src = slide.comparison.fallback;
+    if (fallback) fallback.hidden = true;
+  } else if (image instanceof HTMLImageElement) {
+    image.hidden = true;
+    if (fallback) fallback.hidden = false;
+  }
   updateCaseCard(slide);
   renderCaseDots();
   updateCaseFilterButtons();
@@ -314,26 +304,68 @@ function setCaseCategory(category) {
   if (!Object.hasOwn(caseCategories, category)) {
     return;
   }
+  cancelCaseSlideAnimation();
+  const returningToAll = category === "all" && caseState.category !== "all";
   caseState.category = category;
-  if (!filteredCaseSlides().some((slide) => slide.id === caseState.slideId)) {
+  if (returningToAll) {
+    caseState.slideId = caseSlides[0].id;
+  } else if (!filteredCaseSlides().some((slide) => slide.id === caseState.slideId)) {
     caseState.slideId = filteredCaseSlides()[0]?.id ?? caseSlides[0].id;
   }
   renderCaseSlide();
 }
 
 function navigateCaseSlide(direction) {
+  if (caseSlideAnimating) {
+    return;
+  }
   const visibleSlides = filteredCaseSlides();
   const currentPosition = visibleSlides.findIndex((slide) => slide.id === caseState.slideId);
   const nextPosition = (currentPosition + direction + visibleSlides.length) % visibleSlides.length;
-  caseState.slideId = visibleSlides[nextPosition].id;
-  renderCaseSlide();
+  const nextSlide = visibleSlides[nextPosition];
+  if (reducedMotion.matches || !caseLayout) {
+    caseState.slideId = nextSlide.id;
+    renderCaseSlide();
+    return;
+  }
+
+  const animationToken = ++caseSlideAnimationToken;
+  caseSlideAnimating = true;
+  caseLayout.dataset.slideDirection = direction > 0 ? "next" : "previous";
+  caseLayout.classList.add("is-sliding-out");
+  caseSlideAnimationTimer = window.setTimeout(() => {
+    if (animationToken !== caseSlideAnimationToken) {
+      return;
+    }
+    caseState.slideId = nextSlide.id;
+    renderCaseSlide();
+    caseLayout.classList.remove("is-sliding-out");
+    caseLayout.classList.add("is-sliding-in");
+
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        if (animationToken !== caseSlideAnimationToken) {
+          return;
+        }
+        caseLayout.classList.remove("is-sliding-in");
+        caseSlideAnimationTimer = window.setTimeout(() => {
+          if (animationToken === caseSlideAnimationToken) {
+            caseSlideAnimating = false;
+          }
+        }, 180);
+      });
+    });
+  }, 180);
 }
 
 function preloadCaseSlide(slide) {
   if (!slide) {
     return;
   }
-  [slide.before.webp, slide.after.webp].forEach((source) => {
+  const sources = slide.comparison
+    ? [slide.comparison.fallback]
+    : [slide.before?.webp, slide.after?.webp].filter(Boolean);
+  sources.forEach((source) => {
     if (preloadedCaseImages.has(source)) {
       return;
     }
@@ -421,6 +453,7 @@ caseDots?.addEventListener("click", (event) => {
   }
   const slide = filteredCaseSlides().find((item) => item.id === dot.dataset.caseDotId);
   if (slide) {
+    cancelCaseSlideAnimation();
     caseState.slideId = slide.id;
     renderCaseSlide();
   }
@@ -482,6 +515,16 @@ caseLayout?.querySelectorAll("[data-case-image-slot] img[data-case-image]").forE
     image.hidden = true;
     console.error(`Unable to load case-study image: ${image.currentSrc || image.src}`);
   });
+});
+
+const caseComparisonImage = document.querySelector("[data-case-comparison-image]");
+const caseComparisonFallback = document.querySelector(".case-comparison__fallback");
+caseComparisonImage?.addEventListener("error", () => {
+  caseComparisonImage.hidden = true;
+  if (caseComparisonFallback) {
+    caseComparisonFallback.hidden = false;
+  }
+  console.error(`Unable to load case-study comparison image: ${caseComparisonImage.currentSrc || caseComparisonImage.src}`);
 });
 
 caseLayout?.querySelectorAll("[data-case-step]").forEach((button) => {

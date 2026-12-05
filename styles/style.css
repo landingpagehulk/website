@@ -481,13 +481,13 @@ a {
   overflow-x: clip;
   /* min-height: clamp(900px, 89.55vw, 1354px); */
   padding: 44px 0 64px;
-  background: var(--cream);
+  background: #fffffb;
   content-visibility: auto;
   contain-intrinsic-size: auto 1246px;
 }
 
 .case-studies__shell {
-  width: min(calc(100% - 64px), 1320px);
+  width: min(calc(100% - 64px), 1100px);
 }
 
 .section-heading {
@@ -566,14 +566,49 @@ a {
   font-weight: 700;
 }
 
+@media (min-width: 1101px) {
+  .case-filter {
+    font-size: 24px;
+  }
+}
+
 .case-layout {
   position: relative;
   display: grid;
-  width: min(100%, 1110px);
+  width: min(100%, 1100px);
   margin-inline: auto;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: 468px minmax(0, 1fr);
   align-items: center;
   isolation: isolate;
+}
+
+.case-layout .achievement-card,
+.case-layout .case-comparison {
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.case-layout.is-sliding-out[data-slide-direction="next"] .achievement-card,
+.case-layout.is-sliding-out[data-slide-direction="next"] .case-comparison {
+  opacity: 0;
+  transform: translateX(-28px);
+}
+
+.case-layout.is-sliding-out[data-slide-direction="previous"] .achievement-card,
+.case-layout.is-sliding-out[data-slide-direction="previous"] .case-comparison {
+  opacity: 0;
+  transform: translateX(28px);
+}
+
+.case-layout.is-sliding-in[data-slide-direction="next"] .achievement-card,
+.case-layout.is-sliding-in[data-slide-direction="next"] .case-comparison {
+  opacity: 0;
+  transform: translateX(28px);
+}
+
+.case-layout.is-sliding-in[data-slide-direction="previous"] .achievement-card,
+.case-layout.is-sliding-in[data-slide-direction="previous"] .case-comparison {
+  opacity: 0;
+  transform: translateX(-28px);
 }
 
 .achievement-card {
@@ -581,18 +616,18 @@ a {
   z-index: 2;
   grid-column: 1;
   grid-row: 1;
-  width: calc(100% - clamp(72px, 5vw, 96px) + 5px);
-  align-self: end;
+  width: 100%;
+  height: 578px;
+  align-self: center;
   display: flex;
   min-width: 0;
-  min-height: clamp(320px, 24vw, 360px);
-  margin-bottom: clamp(14px, 1.4vw, 22px);
-  align-self: center;
   flex-direction: column;
-  padding: clamp(24px, 2.2vw, 34px);
-  border-radius: 24px 0 0 24px;
-  background: var(--brown);
-  color: #fff;
+  padding: 28px 28px 24px;
+  border: 1px solid #6d6d6d;
+  border-right: 0;
+  border-radius: 20px 0 0 20px;
+  background: #fff;
+  color: var(--ink);
 }
 
 .achievement-card__heading p {
@@ -606,17 +641,46 @@ a {
 .achievement-card__heading h3 {
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(22px, 1.7vw, 26px);
+  font-size: 27px;
   letter-spacing: -0.03em;
-  line-height: 0.98;
+  line-height: 1;
   overflow-wrap: anywhere;
+}
+
+.achievement-card__challenge {
+  margin-top: 14px;
+}
+
+.achievement-card__challenge h4,
+.achievement-card h4 {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.achievement-card__challenge p {
+  max-width: 390px;
+  margin: 0;
+  color: #3e3e3e;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.achievement-card__solutions-title {
+  margin: 24px 0 8px !important;
+}
+
+.achievement-card__results-title {
+  margin: 12px 0 2px !important;
 }
 
 .achievement-card__stats {
   display: flex;
   justify-content: space-between;
   gap: clamp(6px, 0.8vw, 12px);
-  padding: clamp(12px, 1.1vw, 16px) 0;
+  padding: 10px 0 16px;
 }
 
 .achievement-card__stats div {
@@ -635,15 +699,15 @@ a {
 }
 
 .achievement-card__stats strong {
-  color: #f7f6ed;
-  font-size: clamp(9px, 0.7vw, 11px);
+  color: var(--ink);
+  font-size: 13px;
   text-align: center;
   overflow-wrap: anywhere;
 }
 
 .achievement-card h4 {
   margin: 0 0 7px;
-  font-size: clamp(11px, 0.8vw, 12px);
+  font-size: 15px;
   font-weight: 800;
 }
 
@@ -658,8 +722,9 @@ a {
 .achievement-card__list li {
   position: relative;
   padding-left: 22px;
-  font-size: clamp(10px, 0.72vw, 11px);
-  line-height: 1.25;
+  color: #3e3e3e;
+  font-size: 13px;
+  line-height: 1.35;
   overflow-wrap: anywhere;
 }
 
@@ -679,17 +744,133 @@ a {
   place-items: center;
 }
 
+@media (min-width: 1101px) {
+  .case-studies__shell {
+    width: min(calc(100% - 64px), 1080px);
+  }
+
+  .case-layout {
+    width: min(100%, 1080px);
+  }
+
+  .case-studies :is(h1, h2, h3, h4, p, button, a, span, strong, li, figcaption, small, em) {
+    color: #1c1c1c !important;
+  }
+
+  .case-studies .section-heading h2 {
+    font-size: 110px;
+  }
+
+  .case-studies .section-heading h2 em {
+    color: #853913 !important;
+  }
+
+  .case-studies .carousel-arrow {
+    color: #fff !important;
+  }
+
+  .achievement-card {
+    height: auto;
+    min-height: 578px;
+  }
+
+  .achievement-card__heading h3 {
+    font-family: var(--body);
+    font-size: 34px;
+    font-weight: 800;
+  }
+
+  .achievement-card__challenge h4,
+  .achievement-card h4.achievement-card__solutions-title {
+    font-size: 22px;
+  }
+
+  .achievement-card__challenge h4 {
+    margin-bottom: 15px;
+  }
+
+  .achievement-card h4.achievement-card__solutions-title {
+    margin-bottom: 15px !important;
+  }
+
+  .achievement-card__challenge p {
+    font-size: 16px;
+  }
+
+  .achievement-card__list li {
+    font-size: 16px;
+  }
+
+  .achievement-card h4.achievement-card__results-title {
+    font-size: 18px;
+    margin-bottom: 10px !important;
+  }
+
+  .achievement-card__stats strong {
+    font-size: 16px;
+  }
+
+  .achievement-card__stats img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .achievement-card__stats div {
+    gap: 8px;
+  }
+
+  .achievement-card .audit-button--small {
+    font-size: 20px;
+    border-width: 2px;
+    margin-top: 20px;
+    padding-block: 15px;
+  }
+}
+
 .audit-button--small {
   width: 100%;
-  min-height: 38px;
+  min-height: 50px;
   margin-top: auto;
   flex-direction: row;
   gap: 8px;
-  padding: 8px 12px;
-  border-radius: 9px;
+  padding: 10px 12px;
+  border: 1px solid #111;
+  border-radius: 10px;
   font-family: var(--display);
-  font-size: clamp(11px, 0.85vw, 13px);
+  font-size: 14px;
   line-height: 1.2;
+}
+
+.case-comparison {
+  position: relative;
+  z-index: 1;
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  height: auto;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  border: 1px solid #7d7d7d;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.case-comparison img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.case-comparison__fallback {
+  color: var(--brown);
+  font-size: 13px;
+  text-align: center;
+}
+
+.case-dots {
+  display: none;
 }
 
 .audit-button--small > img {
@@ -762,6 +943,51 @@ a {
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
 }
 
+.case-visuals.is-comparison {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  width: min(470px, 100%);
+  max-width: 470px;
+  margin-inline: auto;
+}
+
+.case-visuals.is-comparison .case-page--before,
+.case-visuals.is-comparison .case-scroll-hint {
+  display: none;
+}
+
+.case-visuals.is-comparison .case-page--after {
+  width: 100%;
+  margin-top: 0;
+}
+
+.case-visuals.is-comparison .case-page--after figcaption {
+  display: none;
+}
+
+.case-visuals.is-comparison .case-page--after .case-page__image {
+  width: 100%;
+  height: clamp(520px, 40vw, 620px);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.case-visuals.is-comparison .case-page__image picture {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.case-visuals.is-comparison .case-page__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .case-page__image picture,
 .case-page__image img {
   display: block;
@@ -825,6 +1051,17 @@ a {
   transform: translateY(-50%) scale(1.08);
 }
 
+.carousel-arrow svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.25;
+}
+
 .carousel-arrow--left {
   left: clamp(-20px, -1.4vw, -10px);
 }
@@ -836,24 +1073,45 @@ a {
 .case-dots {
   display: flex;
   justify-content: center;
-  gap: 12px;
-  margin-top: 24px;
+  width: min(200px, 100%);
+  margin: 24px auto 0;
+  gap: 0;
 }
 
 .case-dots button {
-  width: 12px;
-  height: 12px;
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 24px;
   padding: 0;
-  border: 1px solid var(--ink);
-  border-radius: 50%;
+  border: 0;
   background: transparent;
   cursor: pointer;
-  transition: background-color 160ms ease, transform 160ms ease;
 }
 
-.case-dots button.is-active {
-  background: var(--ink);
-  transform: scale(1.12);
+.case-dots button::before {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  left: 0;
+  height: 4px;
+  background: #c6d6da;
+  content: "";
+}
+
+.case-dots button.is-active::before {
+  background: #2b2b2b;
+}
+
+.case-dots button:focus-visible {
+  outline: 2px solid #337db5;
+  outline-offset: 2px;
+}
+
+@media (max-width: 767px) {
+  .case-dots {
+    margin-top: 18px;
+  }
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -882,7 +1140,9 @@ a {
 
 @media (prefers-reduced-motion: reduce) {
   .case-page__image img,
-  .case-dots button {
+  .case-dots button,
+  .case-layout .achievement-card,
+  .case-layout .case-comparison {
     transition: none !important;
   }
 }
@@ -2806,6 +3066,17 @@ a {
     align-items: stretch;
   }
 
+  .case-comparison {
+    order: 0;
+    width: calc(100% - 40px);
+    height: auto;
+    margin-inline: auto;
+  }
+
+  .case-comparison img {
+    padding: 0;
+  }
+
   .case-visuals {
     position: relative;
     order: 0;
@@ -2846,6 +3117,14 @@ a {
     border-radius: 14px;
   }
 
+  .case-visuals.is-comparison {
+    max-width: 390px;
+  }
+
+  .case-visuals.is-comparison .case-page--after .case-page__image {
+    height: clamp(300px, 88vw, 390px);
+  }
+
   .case-page__image picture {
     position: relative;
   }
@@ -2872,10 +3151,12 @@ a {
   .achievement-card {
     order: 1;
     align-self: stretch;
-    width: auto;
-    min-height: 0;
+    width: calc(100% - 40px);
+    height: auto;
+    min-height: 390px;
     margin: 28px 20px 0;
     padding: 20px 16px 16px;
+    border: 1px solid #777;
     border-radius: 14px;
   }
 
@@ -2886,6 +3167,19 @@ a {
 
   .achievement-card__heading h3 {
     font-size: clamp(21px, 6vw, 26px);
+  }
+
+  .achievement-card__challenge {
+    margin-top: 12px;
+  }
+
+  .achievement-card__challenge p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .achievement-card__solutions-title {
+    margin-top: 18px !important;
   }
 
   .achievement-card__stats {
@@ -2934,8 +3228,7 @@ a {
   }
 
   .case-dots {
-    gap: 14px;
-    margin: 18px 0 0;
+    margin-top: 18px;
   }
 
   .ingredients {
