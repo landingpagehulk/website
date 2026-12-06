@@ -193,6 +193,10 @@ a {
   text-transform: uppercase;
 }
 
+.hero__title-line--accent.text-shine {
+  display: block;
+}
+
 @media (min-width: 1101px) {
   .hero__title-line--lead {
     font-size: 48px;
@@ -2964,7 +2968,7 @@ a {
   }
 
   .hero__title-line--accent {
-    font-size: 38px;
+    font-size: 32px;
     line-height: 1;
   }
 
