@@ -2943,7 +2943,7 @@ a {
   }
 
   .hero {
-    padding: 46px 0 40px;
+    padding: 35px 0 40px;
   }
 
   .hero__top {
@@ -3563,7 +3563,7 @@ a {
 
   .about__copy h2 {
     margin-bottom: 30px;
-    font-size: 50px;
+    font-size: 42px;
     line-height: 0.98;
   }
 
@@ -3761,7 +3761,7 @@ a {
     --process-line-extension: 59px;
     gap: var(--process-row-gap);
     width: 100%;
-    padding: 58px 20px 34px;
+    padding: 58px 12px 34px;
     margin-top: 38px;
     border-color: var(--ink);
     border-radius: 22px;
@@ -3782,7 +3782,7 @@ a {
 
   .process-list h3 {
     margin: 3px 0 8px;
-    font-size: 34px;
+    font-size: 28px;
   }
 
   .process-list p {
@@ -4038,7 +4038,7 @@ a {
   }
 
   .process-list {
-    padding-inline: 15px;
+    padding-inline: 12px;
   }
 
   .process-list li {
