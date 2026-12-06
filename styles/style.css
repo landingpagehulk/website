@@ -159,20 +159,53 @@ a {
 .hero__title {
   position: relative;
   z-index: 1;
-  width: 100%;
+  width: min(calc(100% - 40px), 1120px);
   color: var(--lime-soft);
-  font-size: clamp(70px, 7.28vw, 110px);
-  letter-spacing: -0.05em;
-  line-height: 0.78;
+  font-family: var(--body);
+  font-size: 56px;
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
   text-align: center;
+  text-transform: none;
 }
 
 .hero__title-line {
   display: block;
 }
 
+.hero__title-highlight {
+  display: inline;
+  padding: 0 0.06em 0.025em;
+  background: var(--lime);
+  color: #000;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  white-space: nowrap;
+}
+
 .hero__title-line--accent {
   color: var(--lime);
+  font-size: 96px;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+  text-transform: uppercase;
+}
+
+@media (min-width: 1101px) {
+  .hero__title-line--lead {
+    font-size: 48px;
+    margin-bottom: 10px;
+  }
+
+  .hero__title-line--accent {
+    font-size: 82px;
+  }
+
+  .hero__preview {
+    margin-top: 0;
+  }
 }
 
 .hero__preview {
@@ -1114,9 +1147,60 @@ a {
   outline-offset: 2px;
 }
 
+.case-studies .case-portfolio-button {
+  display: flex;
+  width: fit-content;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 22px;
+  margin: 26px auto 0;
+  border-radius: 8px;
+  background: #c94f31;
+  color: #ffffff !important;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.case-studies .case-portfolio-button span {
+  color: #ffffff !important;
+}
+
+.case-studies .case-portfolio-button:hover {
+  background: #b94327;
+  transform: translateY(-1px);
+}
+
+.case-studies .case-portfolio-button:focus-visible {
+  outline: 3px solid #2b2b2b;
+  outline-offset: 3px;
+}
+
+.case-portfolio-button__figma {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  padding: 4px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.case-portfolio-button__arrow {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+}
+
 @media (max-width: 767px) {
   .case-dots {
     margin-top: 18px;
+  }
+
+  .case-studies .case-portfolio-button {
+    margin-top: 20px;
   }
 }
 
@@ -2867,20 +2951,21 @@ a {
   }
 
   .hero__title {
-    width: min(300px, calc(100% - 52px));
-    font-size: 60px;
-    letter-spacing: -0.05em;
-    line-height: 0.92;
-    text-align: center;
+    width: calc(100% - 40px);
+    font-size: 38px;
+    letter-spacing: -0.045em;
+    line-height: 1.08;
   }
 
-  .hero__title-line:first-child {
-    text-transform: none;
-    font-size: 50px;
+  .hero__title-line--lead {
+    font-size: 34px;
+    line-height: 1.2;
+    margin-bottom: 10px;
   }
 
   .hero__title-line--accent {
-    text-transform: none;
+    font-size: 38px;
+    line-height: 1;
   }
 
   .hero__preview {
@@ -3920,7 +4005,7 @@ a {
   }
 
   .hero__title {
-    font-size: 60px;
+    width: calc(100% - 16px);
   }
 
   .hero__audit > span {
