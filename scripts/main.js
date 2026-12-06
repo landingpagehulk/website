@@ -115,32 +115,17 @@ const caseSlides = [
       alt: "SOLARID before and after storefront comparison",
     },
   },
-  {
-    id: "murgil",
-    category: "pets",
-    title: "MURGIL",
-    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
-    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
-    bullets: [
-      "Data-Driven Iteration After Launch",
-      "Buy Box And Offer Structure To Reduce Friction",
-      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
-      "Product Storytelling Communication",
-    ],
-    comparison: {
-      fallback: "images/case-murgil-comparison.jpg",
-      width: 2304,
-      height: 2954,
-      alt: "Murgil before and after storefront comparison",
-    },
-  },
 ];
 const caseCategories = {
   all: "all case studies",
   supplements: "supplements case studies",
   food: "food and beverage case studies",
   beauty: "beauty and fashion case studies",
-  pets: "pet case studies",
+};
+const caseCategoryLabels = {
+  supplements: "Supplements",
+  food: "Food & Bev",
+  beauty: "Beauty & Fashion",
 };
 const caseSection = document.querySelector(".case-studies");
 const caseFilters = document.querySelector(".case-filters");
@@ -207,10 +192,14 @@ function renderCaseImage(side, imageData, eager = false) {
 
 function updateCaseCard(slide) {
   const title = document.querySelector("#case-card-title");
+  const categoryLabel = document.querySelector("[data-case-category-label]");
   const bullets = document.querySelector("[data-case-bullets]");
   const challenge = document.querySelector("[data-case-challenge]");
   if (title) {
     title.textContent = slide.title;
+  }
+  if (categoryLabel) {
+    categoryLabel.textContent = caseCategoryLabels[slide.category] ?? "";
   }
   if (challenge) {
     challenge.textContent = slide.challenge ?? "";

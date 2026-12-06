@@ -198,6 +198,10 @@ a {
 }
 
 @media (min-width: 1101px) {
+  .hero {
+    padding-top: 72px;
+  }
+
   .hero__title-line--lead {
     font-size: 48px;
     margin-bottom: 10px;
@@ -679,6 +683,12 @@ a {
   text-transform: uppercase;
 }
 
+.achievement-card__heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .achievement-card__heading h3 {
   margin: 0;
   font-family: var(--display);
@@ -686,6 +696,17 @@ a {
   letter-spacing: -0.03em;
   line-height: 1;
   overflow-wrap: anywhere;
+}
+
+.case-studies .achievement-card__category {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--brown);
+  color: #fff !important;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
 }
 
 .achievement-card__challenge {
@@ -2868,6 +2889,10 @@ a {
 @media (max-width: 767px) {
   .section-shell {
     width: calc(100% - 40px);
+  }
+
+  .hero__title-line--lead {
+    margin-top: 15px;
   }
 
   .bottom-nav {
