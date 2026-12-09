@@ -1705,7 +1705,7 @@ a {
 
 .about {
   overflow: hidden;
-  padding: 80px 0;
+  padding: 96px 0;
   background:
     radial-gradient(ellipse 55% 100% at 50% 50%, rgba(118, 101, 34, 0.65), transparent 72%),
     #010101;
@@ -1721,24 +1721,34 @@ a {
 }
 
 .about__copy {
-  font-size: 14px;
-  line-height: 1.58;
+  font-size: 15px;
+  line-height: 1.65;
 }
 
 .about__eyebrow {
-  margin: 0 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 20px;
   color: var(--lime);
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 10px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
+.about__eyebrow time {
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 15px;
+  white-space: nowrap;
+}
+
 .about__copy h2 {
-  margin: 0 0 30px;
-  font-size: 70px;
+  margin: 0 0 20px;
+  font-size: clamp(48px, 5vw, 64px);
   letter-spacing: -0.06em;
-  line-height: 0.88;
+  line-height: 0.94;
 }
 
 .about__copy h2 em {
@@ -1746,58 +1756,109 @@ a {
   font-style: normal;
 }
 
-.about__copy p {
+.about__copy .about__lead {
+  max-width: 470px;
   margin: 0 0 12px;
-  font-size: 20px;
-  font-weight: 200;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 19px;
+  line-height: 1.5;
 }
 
-.about__copy ul {
-  padding-left: 32px;
-  margin: 0 0 18px;
+.about__lead strong {
+  color: var(--lime);
+  font-weight: 600;
 }
 
-.about__copy li {
-  font-size: 20px;
-  font-weight: 200;
-}
-
-.about__specialization {
-  margin-top: 20px !important;
-  padding-top: 10px;
-  font-size: 20px;
+.about__copy .about__intro {
+  margin: 0 0 10px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
 }
 
 .about__copy .about__promise {
-  margin-top: 30px !important;
-  font-size: 18px;
-  font-weight: 500;
-}
-
-.about__signature {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 4px;
-  margin-top: 22px;
-  font-size: 12px;
-}
-
-.about__signature small {
+  display: inline-flex;
+  padding: 9px 14px;
+  margin: 0 0 20px;
+  border: 1px solid rgba(223, 250, 83, 0.38);
+  border-radius: 8px;
+  background: rgba(223, 250, 83, 0.09);
   color: var(--lime);
   font-size: 15px;
+  font-weight: 600;
 }
 
-.about__signature strong {
-  font-size: 18px;
+.about__achievement {
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.055);
 }
 
-.about__signature img {
-  width: 150px;
-  height: 52px;
-  margin-top: 2px;
-  object-fit: contain;
-  object-position: left center;
+.about__achievement h3,
+.about__specialization h3 {
+  margin: 0 0 8px;
+  color: var(--lime);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.about__achievement h3 span {
+  margin-right: 6px;
+}
+
+.about__achievement p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.about__specialization ul {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  margin: 0 0 18px;
+  list-style: none;
+}
+
+.about__specialization li {
+  position: relative;
+  padding-left: 18px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.about__specialization li::before {
+  position: absolute;
+  top: 0.58em;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--lime);
+  content: "";
+}
+
+.about__copy .about__brands {
+  display: grid;
+  gap: 5px;
+  padding-top: 14px;
+  margin: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.about__brands strong {
+  color: var(--lime);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.08em;
 }
 
 .about__portrait {
@@ -3570,7 +3631,7 @@ a {
   }
 
   .about {
-    padding: 80px 0 50px;
+    padding: 64px 0 50px;
     background:
       radial-gradient(circle 440px at 50% 48%, rgba(118, 101, 34, 0.55), transparent 72%),
       #010101;
@@ -3594,50 +3655,59 @@ a {
 
   .about__copy {
     order: 1;
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.6;
   }
 
   .about__eyebrow {
-    margin-bottom: 10px;
-    font-size: 10px;
+    align-items: flex-start;
+    margin-bottom: 16px;
+    font-size: 9px;
     line-height: 1.5;
   }
 
+  .about__eyebrow time {
+    font-size: 15px;
+  }
+
   .about__copy h2 {
-    margin-bottom: 30px;
-    font-size: 42px;
-    line-height: 0.98;
+    margin-bottom: 18px;
+    font-size: clamp(42px, 11vw, 58px);
+    line-height: 0.96;
   }
 
-  .about__copy p {
-    margin-bottom: 12px;
-  }
-
-  .about__copy > p:not(.about__eyebrow):not(.about__promise),
-  .about__copy li {
+  .about__copy .about__lead {
     font-size: 18px;
-    line-height: 30px;
+    line-height: 1.5;
   }
 
-  .about__copy ul {
+  .about__copy .about__intro {
+    font-size: 14px;
+  }
+
+  .about__copy .about__promise {
+    margin-bottom: 18px;
+    font-size: 14px;
+  }
+
+  .about__achievement {
+    padding: 15px;
     margin-bottom: 18px;
   }
 
-  .about__promise {
-    margin-top: 30px !important;
-    font-size: 18px;
-    font-weight: 500;
+  .about__achievement p,
+  .about__specialization li {
+    font-size: 15px;
+    line-height: 1.6;
   }
 
-  .about__signature {
-    margin-top: 16px;
-    font-size: 11px;
+  .about__specialization ul {
+    gap: 9px;
+    margin-bottom: 16px;
   }
 
-  .about__signature img {
-    width: 180px;
-    height: 63px;
+  .about__copy .about__brands {
+    font-size: 12px;
   }
 
   .pricing {

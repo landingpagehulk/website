@@ -1,5 +1,38 @@
 const navigationEntry = performance.getEntriesByType("navigation")[0];
 
+const currentDateLabel = document.querySelector("[data-current-date]");
+
+if (currentDateLabel instanceof HTMLTimeElement) {
+  const updateCurrentDate = () => {
+    const now = new Date();
+    const year = now.getFullYear();
+    const month = String(now.getMonth() + 1).padStart(2, "0");
+    const day = String(now.getDate()).padStart(2, "0");
+    const formattedDate = new Intl.DateTimeFormat("en-US", {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+    }).format(now).toUpperCase();
+
+    currentDateLabel.dateTime = `${year}-${month}-${day}`;
+    currentDateLabel.textContent = `UPDATED: ${formattedDate}`;
+  };
+
+  const updateAtMidnight = () => {
+    updateCurrentDate();
+    const now = new Date();
+    const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+    window.setTimeout(updateAtMidnight, tomorrow.getTime() - now.getTime());
+  };
+
+  updateAtMidnight();
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) {
+      updateCurrentDate();
+    }
+  });
+}
+
 if (navigationEntry?.type !== "back_forward" && !window.location.hash && "scrollRestoration" in history) {
   history.scrollRestoration = "manual";
   window.addEventListener("pageshow", () => {
