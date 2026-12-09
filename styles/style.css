@@ -159,13 +159,13 @@ a {
 .hero__title {
   position: relative;
   z-index: 1;
-  width: min(calc(100% - 40px), 1120px);
+  width: min(calc(100% - 24px), 1400px);
   color: var(--lime-soft);
   font-family: var(--body);
-  font-size: 56px;
+  font-size: clamp(30px, 3.35vw, 48px);
   font-weight: 600;
   letter-spacing: -0.055em;
-  line-height: 1.08;
+  line-height: 1.12;
   text-align: center;
   text-transform: none;
 }
@@ -176,8 +176,12 @@ a {
 
 .hero__title-highlight {
   display: inline;
-  padding: 0 0.06em 0.025em;
-  background: var(--lime);
+  padding: 0 5px 0.025em;
+  background-color: transparent;
+  background-image: linear-gradient(var(--lime), var(--lime));
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 82%;
   color: #000;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
@@ -186,7 +190,7 @@ a {
 
 .hero__title-line--accent {
   color: var(--lime);
-  font-size: 96px;
+  font-size: clamp(48px, 5.7vw, 82px);
   font-weight: 900;
   letter-spacing: -0.06em;
   line-height: 0.98;
@@ -203,12 +207,16 @@ a {
   }
 
   .hero__title-line--lead {
-    font-size: 48px;
-    margin-bottom: 10px;
+    font-size: 46px;
   }
 
   .hero__title-line--accent {
-    font-size: 82px;
+    font-size: 70px;
+  }
+
+  .hero .hero__audit {
+    min-height: 64px;
+    padding-block: 6px;
   }
 
   .hero__preview {
@@ -260,6 +268,12 @@ a {
 
 .hero__preview:hover .hero__play {
   transform: translate(-50%, -52%) scale(1.04);
+}
+
+.hero__audit-arrow {
+  width: 34px;
+  height: 24px;
+  flex: 0 0 auto;
 }
 
 .audit-button {
@@ -2980,20 +2994,20 @@ a {
   }
 
   .hero__title {
-    width: calc(100% - 40px);
-    font-size: 38px;
+    width: calc(100% - 32px);
+    font-size: 26px;
     letter-spacing: -0.045em;
-    line-height: 1.08;
+    line-height: 1.2;
   }
 
   .hero__title-line--lead {
-    font-size: 34px;
+    font-size: 26px;
     line-height: 1.2;
-    margin-bottom: 10px;
+    margin-bottom: 6px;
   }
 
   .hero__title-line--accent {
-    font-size: 32px;
+    font-size: 50px;
     line-height: 1;
   }
 
@@ -3021,7 +3035,7 @@ a {
     letter-spacing: 0.02em;
   }
 
-  .hero__audit > span img {
+  .hero__audit-arrow {
     width: 20px;
     height: 20px;
   }
