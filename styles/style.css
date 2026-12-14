@@ -3077,7 +3077,7 @@ a {
 
   .hero__title {
     width: calc(100% - 24px);
-    font-size: 36px;
+    font-size: 40px;
     letter-spacing: -0.05em;
     line-height: 1.12;
   }
@@ -3090,7 +3090,7 @@ a {
   }
 
   .hero__title-line--lead {
-    margin-bottom: 0;
+    margin-bottom: 8px;
   }
 
   .hero__preview {
@@ -4117,7 +4117,7 @@ a {
 
   .hero__title {
     width: calc(100% - 16px);
-    font-size: 36px;
+    font-size: 40px;
   }
 
   .comparison__title {
