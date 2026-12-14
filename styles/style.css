@@ -3077,9 +3077,16 @@ a {
 
   .hero__title {
     width: calc(100% - 24px);
-    font-size: clamp(25px, 7.8vw, 36px);
+    font-size: 36px;
     letter-spacing: -0.05em;
     line-height: 1.12;
+  }
+
+  .hero__title-highlight {
+    display: inline;
+    white-space: normal;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
   }
 
   .hero__title-line--lead {
@@ -4110,7 +4117,7 @@ a {
 
   .hero__title {
     width: calc(100% - 16px);
-    font-size: clamp(25px, 7.8vw, 36px);
+    font-size: 36px;
   }
 
   .comparison__title {
