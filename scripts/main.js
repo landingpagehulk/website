@@ -111,6 +111,44 @@ const caseSlides = [
     },
   },
   {
+    id: "wild-earth",
+    category: "supplements",
+    title: "WILD EARTH",
+    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
+    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
+    bullets: [
+      "Data-Driven Iteration After Launch",
+      "Buy Box And Offer Structure To Reduce Friction",
+      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
+      "Product Storytelling Communication",
+    ],
+    comparison: {
+      fallback: "images/case-wild-earth-comparison.png",
+      width: 1854,
+      height: 2393,
+      alt: "WILD EARTH before and after storefront comparison",
+    },
+  },
+  {
+    id: "wild-earth-mobile",
+    category: "supplements",
+    title: "WILD EARTH",
+    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
+    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
+    bullets: [
+      "Data-Driven Iteration After Launch",
+      "Buy Box And Offer Structure To Reduce Friction",
+      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
+      "Product Storytelling Communication",
+    ],
+    comparison: {
+      fallback: "images/case-wild-earth-mobile-comparison.jpg",
+      width: 1854,
+      height: 2397,
+      alt: "WILD EARTH before and after storefront comparison",
+    },
+  },
+  {
     id: "alcami-shilajit",
     category: "food",
     title: "ALCAMI",
@@ -776,3 +814,92 @@ faqItems.forEach((item) => {
     }
   });
 });
+
+const croCalculator = document.querySelector("[data-cro-calculator]");
+
+if (croCalculator instanceof HTMLElement) {
+  const visitorsSlider = croCalculator.querySelector("#cro-visitors");
+  const orderValueSlider = croCalculator.querySelector("#cro-order-value");
+  const conversionRateSlider = croCalculator.querySelector("#cro-conversion-rate");
+  const conversionLiftSlider = croCalculator.querySelector("#cro-conversion-lift");
+  const visitorsOutput = croCalculator.querySelector("#cro-visitors-value");
+  const orderValueOutput = croCalculator.querySelector("#cro-order-value-value");
+  const conversionRateOutput = croCalculator.querySelector("#cro-conversion-rate-value");
+  const conversionLiftOutput = croCalculator.querySelector("#cro-conversion-lift-value");
+  const currentRevenueOutput = croCalculator.querySelector("#cro-current-revenue");
+  const newConversionRateOutput = croCalculator.querySelector("#cro-new-conversion-rate");
+  const monthlyLiftOutput = croCalculator.querySelector("#cro-monthly-lift");
+  const annualLiftOutput = croCalculator.querySelector("#cro-annual-lift");
+
+  if (
+    visitorsSlider instanceof HTMLInputElement
+    && orderValueSlider instanceof HTMLInputElement
+    && conversionRateSlider instanceof HTMLInputElement
+    && conversionLiftSlider instanceof HTMLInputElement
+    && visitorsOutput instanceof HTMLOutputElement
+    && orderValueOutput instanceof HTMLOutputElement
+    && conversionRateOutput instanceof HTMLOutputElement
+    && conversionLiftOutput instanceof HTMLOutputElement
+    && currentRevenueOutput instanceof HTMLOutputElement
+    && newConversionRateOutput instanceof HTMLOutputElement
+    && monthlyLiftOutput instanceof HTMLOutputElement
+    && annualLiftOutput instanceof HTMLOutputElement
+  ) {
+    const numberFormatter = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+    const currencyFormatter = new Intl.NumberFormat("en-US", {
+      style: "currency",
+      currency: "USD",
+      maximumFractionDigits: 0,
+    });
+
+    const updateRangeProgress = (slider) => {
+      const minimum = Number(slider.min);
+      const maximum = Number(slider.max);
+      const value = Number(slider.value);
+      const progress = ((value - minimum) / (maximum - minimum)) * 100;
+      slider.style.setProperty("--range-progress", `${progress}%`);
+    };
+
+    const updateCroCalculator = () => {
+      const visitors = Number(visitorsSlider.value);
+      const orderValue = Number(orderValueSlider.value);
+      const conversionRate = Number(conversionRateSlider.value);
+      const conversionLift = Number(conversionLiftSlider.value);
+      const currentMonthlyRevenue = visitors * orderValue * (conversionRate / 100);
+      const newConversionRate = conversionRate * (1 + conversionLift / 100);
+      const extraMonthlyRevenue = currentMonthlyRevenue * (conversionLift / 100);
+
+      visitorsOutput.value = numberFormatter.format(visitors);
+      orderValueOutput.value = currencyFormatter.format(orderValue);
+      conversionRateOutput.value = `${conversionRate.toFixed(1)}%`;
+      conversionLiftOutput.value = `+${conversionLift.toFixed(0)}%`;
+      currentRevenueOutput.value = currencyFormatter.format(currentMonthlyRevenue);
+      newConversionRateOutput.value = `${newConversionRate.toFixed(2)}%`;
+      monthlyLiftOutput.value = currencyFormatter.format(extraMonthlyRevenue);
+      annualLiftOutput.value = currencyFormatter.format(extraMonthlyRevenue * 12);
+
+      visitorsSlider.setAttribute("aria-valuetext", `${numberFormatter.format(visitors)} monthly visitors`);
+      orderValueSlider.setAttribute("aria-valuetext", `${currencyFormatter.format(orderValue)} average order value`);
+      conversionRateSlider.setAttribute("aria-valuetext", `${conversionRate.toFixed(1)} percent conversion rate`);
+      conversionLiftSlider.setAttribute("aria-valuetext", `${conversionLift.toFixed(0)} percent conversion rate lift`);
+
+      [
+        visitorsSlider,
+        orderValueSlider,
+        conversionRateSlider,
+        conversionLiftSlider,
+      ].forEach(updateRangeProgress);
+    };
+
+    [
+      visitorsSlider,
+      orderValueSlider,
+      conversionRateSlider,
+      conversionLiftSlider,
+    ].forEach((slider) => slider.addEventListener("input", updateCroCalculator));
+
+    updateCroCalculator();
+  } else {
+    console.error("CRO calculator markup is missing a required control or output.");
+  }
+}

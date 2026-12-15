@@ -42,6 +42,10 @@
             <span class="hero__title-line hero__title-line--lead">Less Ad Spend.</span>
             <span class="hero__title-line hero__title-line--accent"><mark class="hero__title-highlight">Generate More Revenue.</mark></span>
           </h1>
+          <p class="hero__subtitle">
+            <span class="hero__subtitle-lead">Your traffic isn't the problem. <strong>Your page is.</strong></span>
+            <span class="hero__subtitle-detail">I build your <strong>Shopify product page or landing page</strong>, test it against your current page, and keep building for free until <strong>your new page wins.</strong></span>
+          </p>
           <button class="hero__preview" type="button" data-open-preview aria-label="Open the page design preview">
             <picture>
               <source media="(max-width: 767px)" srcset="images/hero-mobile.png">
@@ -78,7 +82,7 @@
         <div class="comparison__inner">
           <h2 class="display comparison__title" id="comparison-title">
             <span>KNOW WHICH A/B TEST</span>
-            <span><em class="text-shine">WINS BEFORE</em> YOU RUN IT</span>
+            <span><em>WINS BEFORE</em> YOU RUN IT</span>
           </h2>
           <div class="comparison__figures">
             <figure class="comparison-card comparison-card--before">
@@ -87,7 +91,7 @@
               <img src="images/comparison-before.png" alt="Before: a granola storefront with a low-converting product page">
             </figure>
             <figure class="comparison-card comparison-card--after">
-              <figcaption class="display comparison-card__metric text-shine">4.75%</figcaption>
+              <figcaption class="display comparison-card__metric">4.75%</figcaption>
               <span class="comparison-card__label comparison-card__label--after">AFTER</span>
               <img src="images/comparison-after.png" alt="After: a redesigned Virtue Granola storefront">
             </figure>
@@ -336,8 +340,100 @@
               </ul>
               <a class="pricing-card__button pricing-card__button--light" href="https://calendly.com/shishir-helps/15min" target="_blank" rel="noopener noreferrer">
                 LET’S TALK
+                <svg class="pricing-card__arrow" aria-hidden="true" viewBox="0 0 20 20" fill="none">
+                  <path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
               </a>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cro-calculator" aria-labelledby="cro-calculator-title">
+        <div class="section-shell">
+          <header class="section-heading cro-calculator__heading">
+            <p class="eyebrow"><span></span> CRO REVENUE CALCULATOR <span></span></p>
+            <h2 class="display" id="cro-calculator-title">SAME TRAFFIC.<br><em>MORE REVENUE.</em></h2>
+            <p>See what a higher conversion rate could mean for your store, using the traffic you already have.</p>
+          </header>
+
+          <div class="cro-calculator__panel" data-cro-calculator>
+            <section class="cro-calculator__inputs" aria-labelledby="cro-calculator-inputs-title">
+              <p class="cro-calculator__eyebrow">Your store today</p>
+              <h3 id="cro-calculator-inputs-title">Start with your numbers</h3>
+              <p class="cro-calculator__intro">Adjust the sliders to match your current store.</p>
+
+              <div class="cro-calculator__fields">
+                <div class="cro-calculator__field">
+                  <div class="cro-calculator__field-heading">
+                    <label for="cro-visitors">Monthly visitors</label>
+                    <output id="cro-visitors-value" for="cro-visitors">60,000</output>
+                  </div>
+                  <input id="cro-visitors" type="range" min="5000" max="200000" step="5000" value="60000">
+                  <div class="cro-calculator__range-labels" aria-hidden="true"><span>5,000</span><span>200,000</span></div>
+                </div>
+
+                <div class="cro-calculator__field">
+                  <div class="cro-calculator__field-heading">
+                    <label for="cro-order-value">Average order value</label>
+                    <output id="cro-order-value-value" for="cro-order-value">$75</output>
+                  </div>
+                  <input id="cro-order-value" type="range" min="10" max="500" step="5" value="75">
+                  <div class="cro-calculator__range-labels" aria-hidden="true"><span>$10</span><span>$500</span></div>
+                </div>
+
+                <div class="cro-calculator__field">
+                  <div class="cro-calculator__field-heading">
+                    <label for="cro-conversion-rate">Current conversion rate</label>
+                    <output id="cro-conversion-rate-value" for="cro-conversion-rate">1.5%</output>
+                  </div>
+                  <input id="cro-conversion-rate" type="range" min="0.5" max="10" step="0.1" value="1.5">
+                  <div class="cro-calculator__range-labels" aria-hidden="true"><span>0.5%</span><span>10%</span></div>
+                </div>
+              </div>
+
+              <div class="cro-calculator__current-revenue">
+                <span>Current monthly revenue</span>
+                <output id="cro-current-revenue">$67,500</output>
+              </div>
+            </section>
+
+            <section class="cro-calculator__impact" aria-labelledby="cro-calculator-impact-title">
+              <p class="cro-calculator__eyebrow">THE OPPORTUNITY</p>
+              <h3 id="cro-calculator-impact-title">With a better conversion rate</h3>
+
+              <div class="cro-calculator__field cro-calculator__field--lift">
+                <div class="cro-calculator__field-heading">
+                  <label for="cro-conversion-lift">Conversion rate lift</label>
+                  <output id="cro-conversion-lift-value" for="cro-conversion-lift">+25%</output>
+                </div>
+                <input id="cro-conversion-lift" type="range" min="0" max="100" step="1" value="25">
+                <div class="cro-calculator__range-labels" aria-hidden="true"><span>0%</span><span>100%</span></div>
+              </div>
+
+              <div class="cro-calculator__new-rate">
+                <span>New conversion rate</span>
+                <output id="cro-new-conversion-rate">1.88%</output>
+              </div>
+
+              <div class="cro-calculator__revenue" aria-live="polite" aria-atomic="true">
+                <p class="cro-calculator__revenue-label">Extra revenue from the same traffic</p>
+                <p class="cro-calculator__revenue-amount">
+                  <output id="cro-monthly-lift">$16,875</output><span>/ month</span>
+                </p>
+                <p class="cro-calculator__revenue-annual">
+                  <output id="cro-annual-lift">$202,500</output><span>/ year</span>
+                </p>
+              </div>
+
+              <p class="cro-calculator__disclaimer">An estimate, not a promise. Actual results depend on your store, offer, and testing.</p>
+              <a class="cro-calculator__cta" href="https://calendly.com/shishir-helps/15min" target="_blank" rel="noopener noreferrer">
+                LET’S TALK ABOUT CRO
+                <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+                  <path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </a>
+            </section>
           </div>
         </div>
       </section>
@@ -407,6 +503,14 @@
             <details>
               <summary>How is the retainer price determined?</summary>
               <p>Retainer pricing is tailored after the A/B test proves the return and we agree on the scope of ongoing work.</p>
+            </details>
+            <details>
+              <summary>How much will my conversion rate increase? Can you guarantee a specific percentage?</summary>
+              <p>I don't promise a fixed percentage before testing, and you should be careful with anyone who does.<br><br><strong>What I guarantee</strong><br>I define what a "win" means before we start, we test your current page against my variant with real traffic, and if my page doesn't beat yours, I build one more variant free.<br><br>And based on my experience across 45+ Shopify stores, I'm confident my first variant will beat your current page.<br><br>And if for any reason the first variant doesn't win, the second one will, because by then we're not working from a hypothesis anymore.</p>
+            </details>
+            <details>
+              <summary>What if the first test doesn't beat my current page?</summary>
+              <p>Based on my experience across 45+ Shopify stores, I'm confident my first variant will beat your current page. It's not a guess.<br><br>Before I design anything, I audit your traffic, your funnel, and how visitors actually behave on your page, so the new page is built to fix the exact leaks costing you sales.<br><br>And if for any reason the first variant doesn't win, the second one will, because I already have the real data.<br><br>That's why I can say this with confidence: the first page is built from experience; the second is built from evidence if the second page is needed.</p>
             </details>
           </div>
         </div>
