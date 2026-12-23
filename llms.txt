@@ -1,0 +1,35 @@
+# Landing Page Hulk
+
+> Shopify CRO & A/B Testing Specialist. Hasan Imam helps Shopify DTC brands turn existing traffic into more sales through data-driven landing pages, product page optimization, and A/B testing — tested until the new page wins.
+
+## About
+- Founder: Hasan Imam, Shopify CRO & A/B Testing Specialist
+- Experience: 45+ Shopify brands, 100+ A/B tests
+- Focus categories: Health & Wellness (supplements), Beauty & Fashion (beauty, skincare, haircare, clothing), Food & Beverage (chocolate, coffee, tea & matcha, drinks)
+- Markets: USA, UK, Canada, Australia, and Europe
+
+## Services
+- CRO & A/B Testing: audits, product page (PDP) optimization, landing pages, advertorial/listicle funnels, buy box and bundle optimization, AOV improvement
+- Shopify Store Creation: store setup, Figma UX/UI design, homepage/PDP/collection pages, theme customization, Replo/PageFly/GemPages/Instant page building
+
+## Offer
+- One hero product page or landing page: $450, cart optimization included
+- Guarantee: variants are built and tested free until the new page beats the current page
+- Typical expected lift: 15–30%, decided by the A/B test
+- Launch in 7 days; tests run 2–4 weeks with sufficient traffic
+
+## Method
+- DISCOVER framework: Traffic Analysis, Page Analysis, Funnel Analysis, User Behavior Analysis
+- Tools: Figma, Microsoft Clarity, GA4, Shopify Analytics, Google Tag Manager, Intelligems, Shoplift
+
+## Selected Results
+- Elaré: 80% conversion uplift
+- BoochBod: 73%+ conversion uplift
+- The Longevity Store: 45% conversion uplift
+- Wellness Nest: conversion rate 1.93% to 3.02%
+
+## Links
+- Website: https://landingpagehulk.com
+- LinkedIn: https://www.linkedin.com/in/landingpagehulk
+- Instagram: https://www.instagram.com/hasan_landingpagehulk
+- Contact: shishir.helps@gmail.com
