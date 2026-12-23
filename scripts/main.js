@@ -77,113 +77,333 @@ if (previewDialog instanceof HTMLDialogElement) {
 
 const caseSlides = [
   {
-    id: "heatable-hoodie",
+    id: "wellness-nest",
     category: "supplements",
-    title: "HEAT HOODY",
-    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
-    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
+    categoryLabel: "Health & Wellness",
+    brandColor: "#1F644F",
+    title: "Wellness Nest",
+    url: "https://wellnessnest.co/products/shilasource-himalayan-shilajit-resin",
+    challenge: "ShilaSource helps men reclaim their drive and confidence, but the original page felt too gentle, buried its strongest proof, and failed to make the 90-day offer feel urgent or compelling.",
+    stats: { sales: "$210K+ SALES", cvr: "3.2%+ CVR", aov: "31%+ AOV" },
     bullets: [
-      "Data-Driven Iteration After Launch",
-      "Buy Box And Offer Structure To Reduce Friction",
-      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
-      "Product Storytelling Communication",
+      "Section-by-Section, Data-Driven Experiments",
+      "Bold, AI-Assisted Copy and Visuals",
+      "Six Benefit Icons in a Scannable Outcome Grid",
+      "Testimonial-Backed Gold CTA",
     ],
-    before: {
-      webp: "images/case-studies/heatable-hoodie-before.webp",
-      fallback: "images/case-studies/heatable-hoodie-before.png",
-      width: 300,
-      height: 3077,
-      alt: "HEAT HOODY storefront before redesign",
-    },
-    after: {
-      webp: "images/case-studies/heatable-hoodie-after.webp",
-      fallback: "images/case-studies/heatable-hoodie-after.png",
-      width: 300,
-      height: 3077,
-      alt: "HEAT HOODY storefront after redesign",
-    },
     comparison: {
-      webp: "images/case-heathoody-comparison.jpg",
-      fallback: "images/case-heathoody-comparison.jpg",
-      width: 589,
-      height: 755,
-      alt: "HEAT HOODY before and after storefront comparison",
+      fallback: "images/case-wellness-nest-comparison.jpg",
+      width: 927,
+      height: 1189,
+      alt: "Wellness Nest ShilaSource product page before and after CRO redesign",
+    },
+  },
+  {
+    id: "longevity-store",
+    category: "supplements",
+    categoryLabel: "Health & Wellness",
+    brandColor: "#611B26",
+    title: "The Longevity Store",
+    url: "https://thelongevitystore.com/products/longevity-one",
+    challenge: "Longevity One replaces ten-plus supplements with one daily drink, but the old page underplayed its value, buried free gifts, and made the subscription offer hard to understand quickly for visitors.",
+    stats: { sales: "$188K+ SALES", cvr: "45%+ CVR Uplift", aov: "13%+ AOV" },
+    bullets: [
+      "Whole Lander Design by Creative",
+      "Buy Box And Offer Made Easy To Understand",
+      "All 90-Day, 30-Day, One-Time Options Optimized",
+      "Benefit-Led Product Storytelling",
+    ],
+    comparison: {
+      fallback: "images/case-longevity-comparison.jpg",
+      width: 927,
+      height: 1205,
+      alt: "The Longevity Store product page before and after CRO redesign",
+    },
+  },
+  {
+    id: "elare",
+    category: "supplements",
+    categoryLabel: "Supplements",
+    brandColor: "#AF5054",
+    title: "Elaré",
+    url: "https://elare.store/products/aged-garlic-extract-7500mg-odorless?variant=50881080295717",
+    challenge: "Elaré had a strong odorless formula, but shoppers saw mismatched benefits, limited education, and scattered proof, making its 24-month aging story and bundle value easy to miss.",
+    stats: { sales: "$365K+ SALES", cvr: "80%+ CVR Uplift", aov: "11%+ AOV" },
+    bullets: [
+      "Brand-Led Visual Refresh",
+      "Clear Bundle Tiers That Make the Best Value Obvious",
+      "Improved Reviews and Product Education",
+      "Free E-book Bonus Highlighted",
+    ],
+    comparison: {
+      fallback: "images/case-elare-comparison.jpg",
+      width: 950,
+      height: 1205,
+      alt: "Elaré aged garlic extract product page before and after CRO redesign",
+    },
+  },
+  {
+    id: "boochbod",
+    category: "supplements",
+    categoryLabel: "Supplements",
+    brandColor: "#09756F",
+    title: "BoochBod",
+    url: "https://www.boochbod.com/products/boochbod-probiotic-kombucha-gummies?variant=53051148599603",
+    challenge: "BoochBod turned real kombucha into a daily gummy, but the original page felt flat, explained benefits poorly, and made subscription savings and frequency choices harder to understand than they needed to be.",
+    stats: { sales: "$128K+ SALES", cvr: "73%+ CVR Uplift", aov: "18%+ AOV" },
+    bullets: [
+      "Real-Time UGC and Reviews Added",
+      "Autoship Savings Lead with Clear Frequency Choices",
+      "Bundle and Subscription Offers Simplified",
+      "Lab Testing and Trust Signals Highlighted",
+    ],
+    comparison: {
+      fallback: "images/case-boochbod-comparison.jpg",
+      width: 927,
+      height: 1189,
+      alt: "BoochBod probiotic kombucha gummies product page before and after CRO redesign",
     },
   },
   {
     id: "wild-earth",
     category: "supplements",
-    title: "WILD EARTH",
-    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
-    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
+    categoryLabel: "Supplements",
+    brandColor: "#697A27",
+    title: "Wild Earth",
+    url: "https://wildearth.com/products/performance-formula-dog-food?variant=40703971033131",
+    challenge: "Wild Earth sold plant-based performance food for dogs, but skeptical owners needed clearer proof, and the original page did not make bag sizes or subscription savings easy to understand.",
+    stats: { sales: "$174K+ REVENUE", cvr: "3.02% CVR", aov: "24%+ AOV" },
     bullets: [
-      "Data-Driven Iteration After Launch",
-      "Buy Box And Offer Structure To Reduce Friction",
-      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
-      "Product Storytelling Communication",
+      "Refreshed Green-Bag Product Hero",
+      "Large-Bag Savings and Subscription Made Clear",
+      "Comparison, Ingredients, and FAQ Reworked to Build Trust",
+      "30-Day Happiness Guarantee",
     ],
     comparison: {
-      fallback: "images/case-wild-earth-comparison.png",
-      width: 1854,
-      height: 2393,
-      alt: "WILD EARTH before and after storefront comparison",
+      fallback: "images/case-wild-earth-comparison.jpg",
+      width: 927,
+      height: 1199,
+      alt: "Wild Earth plant-based dog food product page before and after CRO redesign",
     },
   },
   {
-    id: "wild-earth-mobile",
-    category: "supplements",
-    title: "WILD EARTH",
-    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
-    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
-    bullets: [
-      "Data-Driven Iteration After Launch",
-      "Buy Box And Offer Structure To Reduce Friction",
-      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
-      "Product Storytelling Communication",
-    ],
-    comparison: {
-      fallback: "images/case-wild-earth-mobile-comparison.jpg",
-      width: 1854,
-      height: 2397,
-      alt: "WILD EARTH before and after storefront comparison",
-    },
-  },
-  {
-    id: "alcami-shilajit",
+    id: "super-coffee",
     category: "food",
-    title: "ALCAMI",
-    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
-    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
+    categoryLabel: "Food & Bev",
+    brandColor: "#9B5B12",
+    title: "Super Coffee",
+    url: "https://www.drinksupercoffee.com/products/triple-shot-super-espresso-11oz",
+    challenge: "Super Coffee packed triple espresso, B vitamins, and L-theanine into one can, but the original page looked plain and made flavor and subscription choices unnecessarily confusing for daily shoppers.",
+    stats: { sales: "$328K+ SALES", cvr: "2.32% CVR", aov: "11%+ AOV" },
     bullets: [
-      "Data-Driven Iteration After Launch",
-      "Buy Box And Offer Structure To Reduce Friction",
-      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
-      "Product Storytelling Communication",
+      "Cinematic Product-Pour Hero",
+      "Flavor, Frequency, and Savings Made Easy to Compare",
+      "UGC, Comparison, and FAQ Sections Reworked",
+      "Positive Energy Promise Brought Forward",
     ],
     comparison: {
-      fallback: "images/case-alcami-comparison.jpg",
-      width: 1854,
-      height: 2377,
-      alt: "Alcami Himalayan Shilajit before and after storefront comparison",
+      fallback: "images/case-super-coffee-comparison.jpg",
+      width: 927,
+      height: 1189,
+      alt: "Super Coffee triple-shot espresso product page before and after CRO redesign",
     },
   },
   {
-    id: "solarid",
-    category: "beauty",
-    title: "SOLARID",
-    challenge: "Led by a Shopify CRO & Landing Page Specialist, Hasan helps eCommerce brands improve their customer journey, strengthen their offers, and build pages designed to convert more visitors into customers.",
-    stats: { sales: "$188K+ SALES", cvr: "+20% CVR", aov: "+6% AOV" },
+    id: "javvy-coffee",
+    category: "food",
+    categoryLabel: "Food & Bev",
+    brandColor: "#9D1C31",
+    title: "Javvy Coffee",
+    url: "https://try.javvycoffee.com/",
+    challenge: "Javvy needed a new landing page to sell protein coffee, explain bundles and free gifts clearly, and make choosing a flavor and subscription simple for daily shoppers.",
+    stats: { sales: "$301K+ SALES", cvr: "102% CVR Uplift", aov: "41%+ AOV" },
     bullets: [
-      "Data-Driven Iteration After Launch",
-      "Buy Box And Offer Structure To Reduce Friction",
-      "Optimized 1-Pack, 2-Pack, And 3-Pack Options",
-      "Product Storytelling Communication",
+      "Landing Page Designed from Scratch",
+      "Free Gifts That Strengthen Bundle Value",
+      "Flavor, Reviews, and Product Comparison Brought Together",
+      "Cancel-Anytime Subscription Reassurance Added",
     ],
     comparison: {
-      fallback: "images/case-solarid-comparison.jpg",
-      width: 2304,
-      height: 2954,
-      alt: "SOLARID before and after storefront comparison",
+      fallback: "images/case-javvy-coffee-comparison.jpg",
+      width: 927,
+      height: 1189,
+      alt: "Javvy Coffee protein coffee landing page before and after CRO redesign",
+    },
+  },
+  {
+    id: "nuday",
+    category: "food",
+    categoryLabel: "Food & Bev",
+    brandColor: "#087B49",
+    title: "NUDAY",
+    url: "https://drinknuday.com/products/nuday-hydration-focus-mix",
+    challenge: "NUDAY needed a new page to explain caffeine-free hydration and focus, make the afternoon-crash problem relatable, and turn curious visitors into confident subscribers without overwhelming them.",
+    stats: { sales: "$301K+/MONTH", cvr: "3.66% CVR", aov: "$43 AOV" },
+    bullets: [
+      "Black-and-Green Brand Hero",
+      "Flavor, Gifts, and Subscription Made Easy to Understand",
+      "Formula, Ritual, and Review Sections Built Together",
+      "Transparent Formula Highlighted",
+    ],
+    comparison: {
+      fallback: "images/case-nuday-comparison.jpg",
+      width: 927,
+      height: 1189,
+      alt: "NUDAY hydration and focus mix landing page before and after CRO redesign",
+    },
+  },
+  {
+    id: "vyve",
+    category: "food",
+    categoryLabel: "Food & Bev",
+    brandColor: "#AD1768",
+    title: "VYVE",
+    url: "https://www.vyve.uk/products/awake",
+    challenge: "VYVE sold mushroom coffee for sharper focus and steadier energy, but the original page buried its offer, flavors, and gift value, leaving shoppers unsure which pack was right for them.",
+    stats: { sales: "$129K+/MONTH", cvr: "3.5%+ CVR", aov: "29%+ AOV" },
+    bullets: [
+      "Refreshed Bold Pink Hero",
+      "Pack Savings and Free Gifts Made Obvious",
+      "Benefits, Reviews, and Ingredients Reworked",
+      "90-Day Guarantee Highlighted",
+    ],
+    comparison: {
+      fallback: "images/case-vyve-comparison.jpg",
+      width: 950,
+      height: 1206,
+      alt: "VYVE mushroom coffee product page before and after CRO redesign",
+    },
+  },
+  {
+    id: "beauty-sleep-club",
+    category: "beauty",
+    categoryLabel: "Beauty & Fashion",
+    brandColor: "#A36568",
+    title: "Beauty Sleep Club",
+    url: "https://beautysleepclub.com/products/beauty-sleep-mouth-tape",
+    challenge: "Beauty Sleep Club promised quieter nights and fresher mornings, but the original page made bundle value, free gifts, and per-night costs hard to compare before checkout.",
+    stats: { sales: "$329K+/MONTH", cvr: "4.4%+ CVR", aov: "15%+ AOV" },
+    bullets: [
+      "Soft-Pink Product Gallery Refreshed",
+      "Bundle Value and Per-Night Cost Made Clear",
+      "Problem, Ritual, and Timeline Sections Reworked",
+      "99-Night Guarantee Highlighted",
+    ],
+    comparison: {
+      fallback: "images/case-beauty-sleep-club-comparison.jpg",
+      width: 927,
+      height: 1195,
+      alt: "Beauty Sleep Club mouth tape product page before and after CRO redesign",
+    },
+  },
+  {
+    id: "solawave",
+    category: "beauty",
+    categoryLabel: "Beauty & Fashion",
+    brandColor: "#A93C4C",
+    title: "SolaWave",
+    url: "https://www.solawave.co/products/neck-chest-pro-light-therapy-mask",
+    challenge: "SolaWave needed a new page to justify a premium light-therapy mask, explain its four wavelengths simply, and make the buy-one-get-one offer feel valuable and trustworthy.",
+    stats: { sales: "$121K+/MONTH", cvr: "2.4%+ CVR", aov: "GOOD AOV" },
+    bullets: [
+      "Glowing Red Product Hero",
+      "Free Second Item Made Clear and Valuable",
+      "Science, Results, and Ritual Sections Reworked",
+      "100-Day Returns Highlighted",
+    ],
+    comparison: {
+      fallback: "images/case-solawave-comparison.jpg",
+      width: 927,
+      height: 1194,
+      alt: "SolaWave neck and chest light therapy mask landing page before and after CRO redesign",
+    },
+  },
+  {
+    id: "healthy-sol-soap",
+    category: "beauty",
+    categoryLabel: "Beauty & Fashion",
+    brandColor: "#B43B20",
+    title: "Healthy Sol Soap",
+    url: "https://healthysolsoap.com/pages/pdp",
+    challenge: "Healthy Sol had honest copy but a plain layout, making it hard for shoppers to compare scents and bundle savings or see why five simple ingredients belong in their daily shower routine.",
+    stats: { sales: "$121K+/MONTH", cvr: "3.4%+ CVR", aov: "16%+ AOV" },
+    bullets: [
+      "Same Copy, Warmer Layout",
+      "Scent Options and Bundle Savings Easy to Compare",
+      "Ingredient and Brand Story Sections Reworked",
+      "Lifetime Guarantee Highlighted",
+    ],
+    comparison: {
+      fallback: "images/case-healthy-sol-soap-comparison.jpg",
+      width: 927,
+      height: 1200,
+      alt: "Healthy Sol Soap product page before and after CRO redesign",
+    },
+  },
+  {
+    id: "seranova",
+    category: "beauty",
+    categoryLabel: "Beauty & Fashion",
+    brandColor: "#1B756D",
+    title: "Seranova",
+    url: "https://seranova.com/products/the-micro-infusion-kit?view=infusion-toggle-h-b-r14&_abr=1",
+    challenge: "Seranova promised clinic-level skin results at home, but shoppers needed to understand micro-infusion, trust its safety, and compare supply plans with clear per-application value.",
+    stats: { sales: "$211K+ REVENUE", cvr: "72%+ CVR Uplift", aov: "55%+ AOV" },
+    bullets: [
+      "Refreshed Clinical Kit Visuals",
+      "Supply Plans Clearly Show Cost per Use and Savings",
+      "Results, Steps, and Ingredients Sections Reworked",
+      "Dermatologist-Backed Trust Highlighted",
+    ],
+    comparison: {
+      fallback: "images/case-seranova-comparison.jpg",
+      width: 950,
+      height: 1189,
+      alt: "Seranova micro-infusion kit product page before and after CRO redesign",
+    },
+  },
+  {
+    id: "botanic",
+    category: "beauty",
+    categoryLabel: "Beauty & Fashion",
+    brandColor: "#9F6A40",
+    title: "Botanic",
+    url: "https://trybotanic.com/products/batana-natural-hair-growth-oil",
+    challenge: "Botanic sold single-ingredient batana oil for shedding and thinning edges, but viral claims made shoppers skeptical while bundle and subscription savings were easy to miss.",
+    stats: { sales: "$174K+ REVENUE", cvr: "2.49% CVR", aov: "16%+ AOV" },
+    bullets: [
+      "Warm, Benefit-Led Hero",
+      "Bundle Offers and Free Gifts Made Easy to See",
+      "Timeline and FAQ Sections Reworked for Clarity",
+      "Batch-Tested Purity Proof Highlighted",
+    ],
+    comparison: {
+      fallback: "images/case-botanic-comparison.jpg",
+      width: 927,
+      height: 1199,
+      alt: "Botanic batana hair growth oil product page before and after CRO redesign",
+    },
+  },
+  {
+    id: "heat-hoody",
+    category: "beauty",
+    categoryLabel: "Beauty & Fashion",
+    brandColor: "#246B9A",
+    title: "HeatHoody",
+    url: "https://heathoody.com/",
+    challenge: "HeatHoody promised warmth for people who always feel cold, but flat product photos and unclear sizing, power-bank, and bundle choices made shoppers hesitate over which heated hoodie to choose.",
+    stats: { sales: "$374K+ REVENUE", cvr: "5.02% CVR", aov: "44%+ AOV" },
+    bullets: [
+      "Couple Lifestyle Visual Added",
+      "Sizing, Savings, and Free Gloves Made Clear",
+      "Heating, Reviews, and Returns Sections Reworked",
+      "50,000+ Customers Featured",
+    ],
+    comparison: {
+      fallback: "images/case-heat-hoody-comparison.jpg",
+      width: 927,
+      height: 1195,
+      alt: "HeatHoody heated hoodie product page before and after CRO redesign",
     },
   },
 ];
@@ -202,20 +422,34 @@ const caseSection = document.querySelector(".case-studies");
 const caseFilters = document.querySelector(".case-filters");
 const caseDots = document.querySelector(".case-dots");
 const caseLayout = document.querySelector("[data-case-carousel]");
-const caseVisuals = document.querySelector("[data-case-visuals]");
+const caseImageDialog = document.querySelector(".case-image-dialog");
+const caseImageDialogImage = caseImageDialog?.querySelector("[data-case-image-dialog-image]");
+const caseImageDialogTitle = caseImageDialog?.querySelector("[data-case-image-dialog-title]");
+const closeCaseImageButton = caseImageDialog?.querySelector("[data-close-case-image]");
 const filterStatus = document.querySelector("[data-filter-status]");
-const caseState = { category: "all", slideId: "heatable-hoodie" };
+const caseState = { category: "all", slideId: "wellness-nest" };
 const preloadedCaseImages = new Set();
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const desktopCaseImageMedia = window.matchMedia("(min-width: 1101px)");
 const idle = window.requestIdleCallback?.bind(window) ?? ((callback) => window.setTimeout(callback, 150));
 let caseSlideAnimationTimer;
 let caseSlideAnimationToken = 0;
 let caseSlideAnimating = false;
 
 function filteredCaseSlides() {
-  return caseState.category === "all"
-    ? caseSlides
-    : caseSlides.filter((slide) => slide.category === caseState.category);
+  if (caseState.category === "all") {
+    return caseSlides;
+  }
+
+  const slides = caseSlides.filter((slide) => slide.category === caseState.category);
+  if (caseState.category === "supplements") {
+    const wildEarthIndex = slides.findIndex((slide) => slide.id === "wild-earth");
+    if (wildEarthIndex > 0) {
+      const [wildEarth] = slides.splice(wildEarthIndex, 1);
+      slides.unshift(wildEarth);
+    }
+  }
+  return slides;
 }
 
 function currentCaseSlide() {
@@ -232,45 +466,59 @@ function cancelCaseSlideAnimation() {
   caseSlideAnimating = false;
 }
 
-function renderCaseImage(side, imageData, eager = false) {
-  const slot = caseLayout?.querySelector(`[data-case-image-slot="${side}"]`);
-  const source = slot?.querySelector("source");
-  const image = slot?.querySelector("img[data-case-image]");
-  const fallbackMessage = slot?.querySelector(".case-image-fallback");
-  if (!(source instanceof HTMLSourceElement) || !(image instanceof HTMLImageElement)) {
-    return;
+function getCaseBrandIconFilter(color) {
+  const match = /^#([\da-f]{6})$/i.exec(color);
+  if (!match) {
+    throw new Error(`Invalid case study brand color: ${color}`);
   }
 
-  slot.dataset.autoScrolling = "false";
-  slot.dataset.hoverPending = slot.dataset.hovered === "true" ? "true" : "false";
-  image.style.transition = "none";
-  image.style.transform = "translate3d(0, 0, 0)";
-  image.style.willChange = "auto";
-  image.dataset.fallbackAttempted = "false";
-  image.dataset.fallbackSrc = imageData.fallback;
-  image.width = imageData.width;
-  image.height = imageData.height;
-  image.alt = imageData.alt;
-  image.hidden = false;
-  image.loading = "eager";
-  image.fetchPriority = eager ? "high" : "auto";
-  source.srcset = imageData.webp;
-  image.src = imageData.fallback;
-  if (fallbackMessage) {
-    fallbackMessage.hidden = true;
-  }
+  const channels = [0, 2, 4].map((index) => (
+    Number.parseInt(match[1].slice(index, index + 2), 16) / 255
+  ));
+  const [red, green, blue] = channels.map((channel) => (
+    channel <= 0.04045
+      ? channel / 12.92
+      : ((channel + 0.055) / 1.055) ** 2.4
+  ));
+  const luminance = 0.2126 * red + 0.7152 * green + 0.0722 * blue;
+  const whiteContrast = 1.05 / (luminance + 0.05);
+  const darkContrast = (luminance + 0.05) / 0.05;
+
+  return whiteContrast >= darkContrast
+    ? "brightness(0) invert(1)"
+    : "brightness(0)";
 }
 
 function updateCaseCard(slide) {
   const title = document.querySelector("#case-card-title");
+  const card = document.querySelector(".achievement-card");
   const categoryLabel = document.querySelector("[data-case-category-label]");
   const bullets = document.querySelector("[data-case-bullets]");
   const challenge = document.querySelector("[data-case-challenge]");
+  if (card) {
+    if (slide.brandColor) {
+      card.style.setProperty("--case-brand-accent", slide.brandColor);
+      card.style.setProperty("--case-brand-icon-filter", getCaseBrandIconFilter(slide.brandColor));
+    } else {
+      card.style.removeProperty("--case-brand-accent");
+      card.style.removeProperty("--case-brand-icon-filter");
+    }
+  }
   if (title) {
-    title.textContent = slide.title;
+    if (slide.url) {
+      const link = document.createElement("a");
+      link.href = slide.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.className = "achievement-card__title-link";
+      link.textContent = slide.title;
+      title.replaceChildren(link);
+    } else {
+      title.textContent = slide.title;
+    }
   }
   if (categoryLabel) {
-    categoryLabel.textContent = caseCategoryLabels[slide.category] ?? "";
+    categoryLabel.textContent = slide.categoryLabel ?? caseCategoryLabels[slide.category] ?? "";
   }
   if (challenge) {
     challenge.textContent = slide.challenge ?? "";
@@ -301,8 +549,9 @@ function renderCaseDots() {
     return;
   }
 
+  const slides = filteredCaseSlides();
   const fragment = document.createDocumentFragment();
-  filteredCaseSlides().forEach((slide, index) => {
+  slides.forEach((slide, index) => {
     const dot = document.createElement("button");
     const isCurrent = slide.id === caseState.slideId;
     dot.type = "button";
@@ -315,9 +564,46 @@ function renderCaseDots() {
   caseDots.replaceChildren(fragment);
 }
 
+function updateCaseImageAccessibility(image, slide) {
+  if (desktopCaseImageMedia.matches && slide.comparison) {
+    image.tabIndex = 0;
+    image.setAttribute("role", "button");
+    image.setAttribute("aria-haspopup", "dialog");
+    image.setAttribute("aria-label", `View full-size image: ${slide.title}`);
+    return;
+  }
+
+  image.removeAttribute("tabindex");
+  image.removeAttribute("role");
+  image.removeAttribute("aria-haspopup");
+  image.removeAttribute("aria-label");
+}
+
+function openCaseImageDialog(image) {
+  if (
+    !desktopCaseImageMedia.matches
+    || !(caseImageDialog instanceof HTMLDialogElement)
+    || !(caseImageDialogImage instanceof HTMLImageElement)
+    || image.hidden
+    || !image.currentSrc
+  ) {
+    return;
+  }
+
+  const slide = currentCaseSlide();
+  caseImageDialogImage.src = image.currentSrc;
+  caseImageDialogImage.alt = image.alt;
+  if (caseImageDialogTitle) {
+    caseImageDialogTitle.textContent = slide.title;
+  }
+  caseImageDialog.showModal();
+}
+
 function updateCaseFilterButtons() {
   caseFilters?.querySelectorAll("[data-case-category]").forEach((button) => {
+    const category = button.dataset.caseCategory;
     const isCurrent = button.dataset.caseCategory === caseState.category;
+    button.disabled = category !== "all" && !caseSlides.some((slide) => slide.category === category);
     button.classList.toggle("is-active", isCurrent);
     button.setAttribute("aria-pressed", String(isCurrent));
   });
@@ -356,6 +642,9 @@ function renderCaseSlide({ eager = false } = {}) {
     image.hidden = true;
     if (fallback) fallback.hidden = false;
   }
+  if (image instanceof HTMLImageElement) {
+    updateCaseImageAccessibility(image, slide);
+  }
   updateCaseCard(slide);
   renderCaseDots();
   updateCaseFilterButtons();
@@ -363,18 +652,25 @@ function renderCaseSlide({ eager = false } = {}) {
   const visibleSlides = filteredCaseSlides();
   const position = visibleSlides.findIndex((item) => item.id === slide.id) + 1;
   if (filterStatus) {
-    filterStatus.textContent = `Showing ${caseCategories[caseState.category]}: ${slide.title}, ${position} of ${visibleSlides.length}.`;
+    filterStatus.textContent = visibleSlides.length === 1
+      ? `Showing case study: ${slide.title}.`
+      : `Showing ${caseCategories[caseState.category]}: ${slide.title}, ${position} of ${visibleSlides.length}.`;
   }
 }
 
 function setCaseCategory(category) {
-  if (!Object.hasOwn(caseCategories, category)) {
+  if (
+    !Object.hasOwn(caseCategories, category)
+    || (category !== "all" && !caseSlides.some((slide) => slide.category === category))
+  ) {
     return;
   }
   cancelCaseSlideAnimation();
   const returningToAll = category === "all" && caseState.category !== "all";
   caseState.category = category;
-  if (returningToAll) {
+  if (category === "supplements") {
+    caseState.slideId = filteredCaseSlides()[0]?.id ?? caseSlides[0].id;
+  } else if (returningToAll) {
     caseState.slideId = caseSlides[0].id;
   } else if (!filteredCaseSlides().some((slide) => slide.id === caseState.slideId)) {
     caseState.slideId = filteredCaseSlides()[0]?.id ?? caseSlides[0].id;
@@ -426,80 +722,24 @@ function navigateCaseSlide(direction) {
 }
 
 function preloadCaseSlide(slide) {
-  if (!slide) {
+  const source = slide?.comparison?.fallback;
+  if (!source || preloadedCaseImages.has(source)) {
     return;
   }
-  const sources = slide.comparison
-    ? [slide.comparison.fallback]
-    : [slide.before?.webp, slide.after?.webp].filter(Boolean);
-  sources.forEach((source) => {
-    if (preloadedCaseImages.has(source)) {
-      return;
-    }
-    preloadedCaseImages.add(source);
-    const image = new Image();
-    image.fetchPriority = "low";
-    image.src = source;
-  });
+  preloadedCaseImages.add(source);
+  const image = new Image();
+  image.fetchPriority = "low";
+  image.src = source;
 }
 
 function preloadAdjacentCaseSlides() {
   const visibleSlides = filteredCaseSlides();
+  if (visibleSlides.length < 2) {
+    return;
+  }
   const currentPosition = visibleSlides.findIndex((slide) => slide.id === caseState.slideId);
   preloadCaseSlide(visibleSlides[(currentPosition + 1) % visibleSlides.length]);
   preloadCaseSlide(visibleSlides[(currentPosition - 1 + visibleSlides.length) % visibleSlides.length]);
-}
-
-function startCaseImageScroll(slot) {
-  if (reducedMotion.matches || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-    return;
-  }
-  const image = slot.querySelector("img[data-case-image]");
-  if (!(image instanceof HTMLImageElement)) {
-    return;
-  }
-  if (!image.complete || !image.naturalWidth) {
-    slot.dataset.hoverPending = "true";
-    return;
-  }
-
-  const imageHeight = image.getBoundingClientRect().height;
-  const scrollDistance = Math.max(0, imageHeight - slot.clientHeight);
-  slot.dataset.hoverPending = "false";
-  if (scrollDistance <= 0) {
-    return;
-  }
-
-  slot.dataset.autoScrolling = "true";
-  image.style.willChange = "transform";
-  image.style.transition = `transform ${Math.min(24, Math.max(8, scrollDistance / 100))}s linear`;
-  image.style.transform = `translate3d(0, -${scrollDistance}px, 0)`;
-}
-
-function resetCaseImageScroll(slot) {
-  const image = slot.querySelector("img[data-case-image]");
-  if (!(image instanceof HTMLImageElement)) {
-    return;
-  }
-  const wasScrolling = slot.dataset.autoScrolling === "true";
-  slot.dataset.autoScrolling = "false";
-  slot.dataset.hoverPending = "false";
-  image.style.transition = reducedMotion.matches ? "none" : "transform 350ms ease-out";
-  image.style.transform = "translate3d(0, 0, 0)";
-  image.style.willChange = "auto";
-  if (!wasScrolling || reducedMotion.matches) {
-    image.style.transition = "";
-    return;
-  }
-  const clearTransition = () => {
-    image.style.transition = "";
-  };
-  image.addEventListener("transitionend", clearTransition, { once: true });
-  window.setTimeout(() => {
-    if (slot.dataset.hovered !== "true") {
-      clearTransition();
-    }
-  }, 400);
 }
 
 caseFilters?.addEventListener("click", (event) => {
@@ -527,6 +767,14 @@ caseDots?.addEventListener("click", (event) => {
 });
 
 caseLayout?.addEventListener("click", (event) => {
+  const image = event.target instanceof Element
+    ? event.target.closest("[data-case-comparison-image]")
+    : null;
+  if (image instanceof HTMLImageElement) {
+    openCaseImageDialog(image);
+    return;
+  }
+
   const arrow = event.target instanceof Element
     ? event.target.closest("[data-case-step]")
     : null;
@@ -535,53 +783,43 @@ caseLayout?.addEventListener("click", (event) => {
   }
 });
 
-caseLayout?.addEventListener("pointerenter", (event) => {
-  const slot = event.target instanceof Element
-    ? event.target.closest("[data-case-image-slot]")
-    : null;
-  if (slot instanceof HTMLElement) {
-    slot.dataset.hovered = "true";
-    startCaseImageScroll(slot);
+caseLayout?.addEventListener("keydown", (event) => {
+  if (!(event.target instanceof HTMLImageElement) || event.target !== caseLayout.querySelector("[data-case-comparison-image]")) {
+    return;
   }
-}, true);
-
-caseLayout?.addEventListener("pointerleave", (event) => {
-  const slot = event.target instanceof Element
-    ? event.target.closest("[data-case-image-slot]")
-    : null;
-  if (slot instanceof HTMLElement) {
-    slot.dataset.hovered = "false";
-    resetCaseImageScroll(slot);
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    openCaseImageDialog(event.target);
   }
-}, true);
+});
 
-caseLayout?.querySelectorAll("[data-case-image-slot] img[data-case-image]").forEach((image) => {
-  image.addEventListener("load", () => {
-    const slot = image.closest("[data-case-image-slot]");
-    const fallbackMessage = slot?.querySelector(".case-image-fallback");
-    if (fallbackMessage) {
-      fallbackMessage.hidden = true;
-    }
-    if (slot?.dataset.hoverPending === "true") {
-      startCaseImageScroll(slot);
-    }
-  });
+closeCaseImageButton?.addEventListener("click", () => {
+  if (caseImageDialog instanceof HTMLDialogElement) {
+    caseImageDialog.close();
+  }
+});
 
-  image.addEventListener("error", () => {
-    const source = image.closest("picture")?.querySelector("source");
-    const fallbackMessage = image.closest("[data-case-image-slot]")?.querySelector(".case-image-fallback");
-    if (image.dataset.fallbackAttempted !== "true" && source?.srcset) {
-      image.dataset.fallbackAttempted = "true";
-      source.removeAttribute("srcset");
-      image.src = image.dataset.fallbackSrc;
-      return;
-    }
-    if (fallbackMessage) {
-      fallbackMessage.hidden = false;
-    }
-    image.hidden = true;
-    console.error(`Unable to load case-study image: ${image.currentSrc || image.src}`);
-  });
+caseImageDialog?.addEventListener("click", (event) => {
+  if (event.target === caseImageDialog && caseImageDialog instanceof HTMLDialogElement) {
+    caseImageDialog.close();
+  }
+});
+
+caseImageDialog?.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && caseImageDialog instanceof HTMLDialogElement) {
+    event.preventDefault();
+    caseImageDialog.close();
+  }
+});
+
+desktopCaseImageMedia.addEventListener("change", () => {
+  const image = caseLayout?.querySelector("[data-case-comparison-image]");
+  if (image instanceof HTMLImageElement) {
+    updateCaseImageAccessibility(image, currentCaseSlide());
+  }
+  if (!desktopCaseImageMedia.matches && caseImageDialog instanceof HTMLDialogElement && caseImageDialog.open) {
+    caseImageDialog.close();
+  }
 });
 
 const caseComparisonImage = document.querySelector("[data-case-comparison-image]");
@@ -594,35 +832,10 @@ caseComparisonImage?.addEventListener("error", () => {
   console.error(`Unable to load case-study comparison image: ${caseComparisonImage.currentSrc || caseComparisonImage.src}`);
 });
 
-caseLayout?.querySelectorAll("[data-case-step]").forEach((button) => {
-  button.addEventListener("mouseenter", preloadAdjacentCaseSlides, { passive: true });
-  button.addEventListener("focus", preloadAdjacentCaseSlides, { passive: true });
-});
-
-let casePointerStart;
-caseVisuals?.addEventListener("pointerdown", (event) => {
-  if (event.pointerType === "touch") {
-    casePointerStart = { x: event.clientX, y: event.clientY };
-  }
-}, { passive: true });
-
-caseVisuals?.addEventListener("pointerup", (event) => {
-  if (!casePointerStart || event.pointerType !== "touch") {
+caseSection?.addEventListener("keydown", (event) => {
+  if (caseSlides.length < 2) {
     return;
   }
-  const deltaX = event.clientX - casePointerStart.x;
-  const deltaY = event.clientY - casePointerStart.y;
-  casePointerStart = undefined;
-  if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY) * 1.2) {
-    navigateCaseSlide(deltaX < 0 ? 1 : -1);
-  }
-}, { passive: true });
-
-caseVisuals?.addEventListener("pointercancel", () => {
-  casePointerStart = undefined;
-}, { passive: true });
-
-caseSection?.addEventListener("keydown", (event) => {
   if (event.target instanceof Element && event.target.matches("input, textarea, select, a, button")) {
     return;
   }
@@ -794,7 +1007,9 @@ if (processList) {
 }
 
 renderCaseSlide({ eager: true });
-window.setTimeout(() => idle(preloadAdjacentCaseSlides), 1800);
+if (caseSlides.length > 1) {
+  window.setTimeout(() => idle(preloadAdjacentCaseSlides), 1800);
+}
 
 const faqItems = [...document.querySelectorAll(".faq-list details")];
 
