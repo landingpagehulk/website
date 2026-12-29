@@ -1465,7 +1465,7 @@ a {
 
 .ingredients {
   overflow: hidden;
-  padding: 50px 0 110px;
+  padding: 64px 0 110px;
   background: var(--cream);
 }
 
@@ -1892,7 +1892,7 @@ a {
 
 .about {
   overflow: hidden;
-  padding: 96px 0;
+  padding: 72px 0;
   background:
     radial-gradient(ellipse 55% 100% at 50% 50%, rgba(223, 250, 83, 0.14), transparent 72%),
     linear-gradient(135deg, var(--forest) 0%, var(--forest-card) 48%, var(--forest) 100%);
@@ -2039,6 +2039,10 @@ a {
   color: rgba(255, 255, 255, 0.65);
   font-size: 12px;
   line-height: 1.55;
+}
+
+.about__cta {
+  margin-top: 20px;
 }
 
 .about__brands strong {
@@ -4086,7 +4090,7 @@ a {
   }
 
   .ingredients {
-    padding: 30px 0 30px;
+    padding: 24px 0 30px;
   }
 
   .ingredients__shell {
@@ -4290,7 +4294,7 @@ a {
   }
 
   .about {
-    padding: 64px 0 50px;
+    padding: 48px 0 32px;
     background:
       radial-gradient(circle 440px at 50% 48%, rgba(223, 250, 83, 0.14), transparent 72%),
       linear-gradient(135deg, var(--forest) 0%, var(--forest-card) 48%, var(--forest) 100%);
